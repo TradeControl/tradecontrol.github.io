@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Cash Manager - Overview
-permalink: /cash/manager-overview
+permalink: /cash/manager/overview
 ---
 
 Cash Manager is the main workspace for day-to-day cash activity in Trade Control.
@@ -22,7 +22,7 @@ Use Cash Manager when you want to:
 The Statement is the main operational view.
 
 <div style="max-width: 1200px; margin: 1rem 0;">
-<a href="/cash/manager-overview#guide-index" title="Cash Manager — click to explore">
+<a href="/cash/manager/overview#guide-index" title="Cash Manager — click to explore">
       <img
         src="/images/cash-manager/cm-overview-desktop.png"
         alt="Cash Manager desktop overview"
@@ -57,12 +57,12 @@ On mobile, it uses a single-column detail flow.
 
 Use the pages below by task.
 
-- [Statement](/cash/manager-statement) — review posted and unposted activity, balances, filters, and linked transactions
-- [Payments](/cash/manager-payments) — correct, move, and maintain payments in the correct namespace context
-- [Transfers](/cash/manager-transfers) — move money between cash accounts where transfers are supported
-- [Assets](/cash/manager-assets) — work with asset-account activity and accrual-style entry workflows
-- [Cash Accounts](/cash/manager-cash-accounts) — review and maintain the accounts available to Cash Manager
-- [Reference](/cash/manager-reference) — look up key terms, concepts, and module behaviour in one place
+- [Statement](/cash/manager/statement) — review posted and unposted activity, balances, filters, and linked transactions
+- [Payments](/cash/manager/payments) — correct, move, and maintain payments in the correct namespace context
+- [Transfers](/cash/manager/transfers) — move money between cash accounts where transfers are supported
+- [Assets](/cash/manager/assets) — work with asset-account activity and accrual-style entry workflows
+- [Cash Accounts](/cash/manager/cash-accounts) — review and maintain the accounts available to Cash Manager
+- [Reference](/cash/manager/reference) — look up key terms, concepts, and module behaviour in one place
 
 ## Core ideas
 
@@ -100,9 +100,9 @@ A common working pattern is:
 
 ## Related pages
 
-- [Statement](/cash/manager-statement)
-- [Payments](/cash/manager-payments)
-- [Transfers](/cash/manager-transfers)
-- [Assets](/cash/manager-assets)
-- [Cash Accounts](/cash/manager-cash-accounts)
-- [Reference](/cash/manager-reference)
+- [Statement](/cash/manager/statement)
+- [Payments](/cash/manager/payments)
+- [Transfers](/cash/manager/transfers)
+- [Assets](/cash/manager/assets)
+- [Cash Accounts](/cash/manager/cash-accounts)
+- [Reference](/cash/manager/reference)

@@ -6,7 +6,7 @@ permalink: /tax/self-assessment-map
 
 This guide explains how a sole trader's Trade Control accounting categories are projected into the cumulative MTD Income Tax view used by Tax Hub.
 
-The supplied MIN and STD templates install working mappings. You normally need to change them only if you customize the [Category Tree](/cash/category-tree-getting-around), add Cash Codes or want a different valid grouping of your accounting activity.
+The supplied MIN and STD templates install working mappings. You normally need to change them only if you customize the [Category Tree](/cash/categories/getting-around), add Cash Codes or want a different valid grouping of your accounting activity.
 
 ## What the projection contains
 

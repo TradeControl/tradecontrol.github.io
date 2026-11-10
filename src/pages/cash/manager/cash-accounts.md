@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Cash Manager - Cash Accounts
-permalink: /cash/manager-cash-accounts
+permalink: /cash/manager/cash-accounts
 ---
 
 Use the Cash Accounts workspace to review, add, and maintain the accounts available to Cash Manager.
@@ -100,9 +100,9 @@ Change the account first, then return to the required workspace. The rest of the
 
 ## Related pages
 
-- [Cash Manager overview](/cash/manager-overview)
-- [Statement](/cash/manager-statement)
-- [Payments](/cash/manager-payments)
-- [Assets](/cash/manager-assets)
-- [Transfers](/cash/manager-transfers)
-- [Reference](/cash/manager-reference)
+- [Cash Manager overview](/cash/manager/overview)
+- [Statement](/cash/manager/statement)
+- [Payments](/cash/manager/payments)
+- [Assets](/cash/manager/assets)
+- [Transfers](/cash/manager/transfers)
+- [Reference](/cash/manager/reference)

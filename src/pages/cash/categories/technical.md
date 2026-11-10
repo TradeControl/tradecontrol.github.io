@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Category Tree Technical Guide
-permalink: /cash/category-tree-technical
+permalink: /cash/categories/technical
 ---
 
 ## Index

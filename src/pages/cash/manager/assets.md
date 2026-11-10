@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Cash Manager - Assets
-permalink: /cash/manager-assets
+permalink: /cash/manager/assets
 ---
 
 Use the Assets workspace when you are working with asset-account activity in Cash Manager.
@@ -100,7 +100,7 @@ This may mean unposted asset activity is still visible in the spool and has not 
 
 ## Related pages
 
-- [Cash Manager overview](/cash/manager-overview)
-- [Statement](/cash/manager-statement)
-- [Cash Accounts](/cash/manager-cash-accounts)
-- [Reference](/cash/manager-reference)
+- [Cash Manager overview](/cash/manager/overview)
+- [Statement](/cash/manager/statement)
+- [Cash Accounts](/cash/manager/cash-accounts)
+- [Reference](/cash/manager/reference)

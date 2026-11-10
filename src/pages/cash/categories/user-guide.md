@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title:  Category Tree — User Guide
-permalink: /cash/category-tree-userguide
+permalink: /cash/categories/user-guide
 ---
 
 A practical, user‑focused guide to configuring Trade Control’s Category Tree. It explains why this matters, what the key concepts are, and how to set things up quickly and safely.
@@ -9,6 +9,7 @@ A practical, user‑focused guide to configuring Trade Control’s Category Tree
 ## Index
 
 - [Why: A better foundation than ledgers and nominal codes](#why-a-better-foundation-than-ledgers-and-nominal-codes)
+- [Change control: Evolve the tree without rewriting history](#change-control-evolve-the-tree-without-rewriting-history)
 - [What: Categories, Cash Codes, Totals, Expressions](#what-categories-cash-codes-totals-expressions)
 - [How: Configure step by step](#how-configure-step-by-step)
 - [Outcomes: What you get once configured](#outcomes-what-you-get-once-configured)
@@ -33,6 +34,16 @@ Screenshot:
   <img src="/images/category-tree-desktop.png" alt="Category Tree desktop mode"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
+
+---
+
+## Change control: Evolve the tree without rewriting history
+
+The active Category Tree can evolve with the business. A Published tree is live and editable until it supports a statutory submission. Once submitted, that exact version becomes read-only evidence; further changes begin with a cloned successor Draft.
+
+Drafts do not affect ordinary statements. Validation, review and explicit publication make the successor operational and retain its predecessor for historical reconstruction.
+
+See [Category Tree — Change Control](/cash/categories/change-control) for the complete lifecycle, effective-date rules, statutory lock and Cash Statement version selector.
 
 ---
 

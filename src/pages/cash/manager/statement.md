@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Cash Manager - Statement
-permalink: /cash/manager-statement
+permalink: /cash/manager/statement
 ---
 
 The Statement is the main working view in Cash Manager.
@@ -149,7 +149,7 @@ This usually means:
 
 ## Related pages
 
-- [Cash Manager overview](/cash/manager-overview)
-- [Payments](/cash/manager-payments)
-- [Assets](/cash/manager-assets)
-- [Reference](/cash/manager-reference)
+- [Cash Manager overview](/cash/manager/overview)
+- [Payments](/cash/manager/payments)
+- [Assets](/cash/manager/assets)
+- [Reference](/cash/manager/reference)

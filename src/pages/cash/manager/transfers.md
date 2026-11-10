@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Cash Manager - Transfers
-permalink: /cash/manager-transfers
+permalink: /cash/manager/transfers
 ---
 
 Use the Transfers workspace to plan and manage transfers between cash accounts.
@@ -96,7 +96,7 @@ Check whether the transfer is still a planned accrual and has not yet been poste
 
 ## Related pages
 
-- [Cash Manager overview](/cash/manager-overview)
-- [Statement](/cash/manager-statement)
-- [Cash Accounts](/cash/manager-cash-accounts)
-- [Reference](/cash/manager-reference)
+- [Cash Manager overview](/cash/manager/overview)
+- [Statement](/cash/manager/statement)
+- [Cash Accounts](/cash/manager/cash-accounts)
+- [Reference](/cash/manager/reference)

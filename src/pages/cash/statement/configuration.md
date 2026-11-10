@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Cash Statement Configuration
-permalink: /cash/cash-statement-configuration
+permalink: /cash/statement/configuration
 ---
 
 This page is for the people responsible for configuring the Cash Statement (often an accountant or finance lead). It explains how the **Category Tree** shapes the structure, totals, and computed lines of the Cash Statement.
@@ -165,7 +165,7 @@ Key points:
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
-See: [**Category Tree → Expressions**](/cash/category-tree-technical#8-expression-details) (how to create and register expressions).
+See: [**Category Tree → Expressions**](/cash/categories/technical#8-expression-details) (how to create and register expressions).
 
 ## 6) Tax and statutory-like sections: where recursion applies
 
@@ -192,4 +192,4 @@ Before using the Cash Statement for decision making:
 
 ## Next: Examples
 
-See: [**Cash Statement Examples**](/cash/cash-statement-examples) provides practical advice on interpreting the Cash Statement output.
+See: [**Cash Statement Examples**](/cash/statement/examples) provides practical advice on interpreting the Cash Statement output.

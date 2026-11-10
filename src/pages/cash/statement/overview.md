@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Cash Statement Overview
-permalink: /cash/cash-statement-overview
+permalink: /cash/statement/overview
 ---
 
 ## What the Cash Statement is
@@ -178,6 +178,6 @@ Your work uses the statement to make decisions.
 
 ## Next: Configuring the Category Tree
 
-See: [**Configuring the Category Tree for Cash Statements**](/cash/cash-statement-configuration)  provides detailed guidance on how the Category Tree shapes the Cash Statement.
+See: [**Configuring the Category Tree for Cash Statements**](/cash/statement/configuration)  provides detailed guidance on how the Category Tree shapes the Cash Statement.
 
-Also: [**Cash Statement Examples**](/cash/cash-statement-examples) for practical advice on interpreting the Cash Statement output.
+Also: [**Cash Statement Examples**](/cash/statement/examples) for practical advice on interpreting the Cash Statement output.

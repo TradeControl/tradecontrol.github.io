@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Cash Manager - Payments
-permalink: /cash/manager-payments
+permalink: /cash/manager/payments
 ---
 
 Use the Payments workspace to add and manage payments for the selected cash account.
@@ -108,7 +108,7 @@ Check:
 
 ## Related pages
 
-- [Cash Manager overview](/cash/manager-overview)
-- [Statement](/cash/manager-statement)
-- [Cash Accounts](/cash/manager-cash-accounts)
-- [Reference](/cash/manager-reference)
+- [Cash Manager overview](/cash/manager/overview)
+- [Statement](/cash/manager/statement)
+- [Cash Accounts](/cash/manager/cash-accounts)
+- [Reference](/cash/manager/reference)

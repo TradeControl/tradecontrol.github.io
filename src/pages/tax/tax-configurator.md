@@ -6,7 +6,7 @@ permalink: /tax/tax-configurator
 
 Tax Configurator is where you map accounting categories and Cash Codes to the statutory component fields used by Trade Control.
 
-The supplied templates create a working mapping by default. You normally need to change it only if you modify the [Category Tree](/cash/category-tree-getting-around), add Cash Codes or build your own classification.
+The supplied templates create a working mapping by default. You normally need to change it only if you modify the [Category Tree](/cash/categories/getting-around), add Cash Codes or build your own classification.
 
 ## Mapping guides
 

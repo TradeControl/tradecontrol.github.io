@@ -6,7 +6,7 @@ permalink: dev/index
 
 Trade Control is replacing its functional Accounts and MIS prototypes with a production web platform. The prototypes remain in active private use and provide the accounting and operational model for the new implementation, but they are not commercially delivered products.
 
-Last reviewed 13 October 2026.
+Last reviewed 10 November 2026.
 
 ## The prototype foundation
 
@@ -26,6 +26,7 @@ Their source is retained in the archived [Office prototype](https://github.com/T
 - The Tax Hub workspace and its accounting-source review facilities.
 - The VAT preparation, approval and submission journey, technically validated against HMRC's sandbox services.
 - The [Companies House accounts journey](/tax/tax-hub-companies-house) for unaudited, filleted FRS 105 micro-entity accounts, including accounting-evidence review, exact-document preparation, approval, controlled submission and status continuation.
+- [Category Tree change control](/cash/categories/change-control), preserving the classifications used by statutory submissions while allowing the live tree to evolve through reviewed successor versions.
 
 ### Work continuing toward first release
 

@@ -1,7 +1,7 @@
 ---
-layout: ../../layouts/Documentation.astro
+layout: ../../../layouts/Documentation.astro
 title: Cash Manager - Reference
-permalink: /cash/manager-reference
+permalink: /cash/manager/reference
 ---
 
 Use this page as a quick reference for the main Cash Manager terms and behaviours.
@@ -80,17 +80,17 @@ Where required, the workflow also requests the necessary rebuild action.
 
 ## Quick guide by task
 
-- review balances — [Statement](/cash/manager-statement)
-- correct a payment — [Payments](/cash/manager-payments)
-- move money between accounts — [Transfers](/cash/manager-transfers)
-- work with asset-account activity — [Assets](/cash/manager-assets)
-- review account setup — [Cash Accounts](/cash/manager-cash-accounts)
+- review balances — [Statement](/cash/manager/statement)
+- correct a payment — [Payments](/cash/manager/payments)
+- move money between accounts — [Transfers](/cash/manager/transfers)
+- work with asset-account activity — [Assets](/cash/manager/assets)
+- review account setup — [Cash Accounts](/cash/manager/cash-accounts)
 
 ## Related pages
 
-- [Cash Manager overview](/cash/manager-overview)
-- [Statement](/cash/manager-statement)
-- [Payments](/cash/manager-payments)
-- [Transfers](/cash/manager-transfers)
-- [Assets](/cash/manager-assets)
-- [Cash Accounts](/cash/manager-cash-accounts)
+- [Cash Manager overview](/cash/manager/overview)
+- [Statement](/cash/manager/statement)
+- [Payments](/cash/manager/payments)
+- [Transfers](/cash/manager/transfers)
+- [Assets](/cash/manager/assets)
+- [Cash Accounts](/cash/manager/cash-accounts)

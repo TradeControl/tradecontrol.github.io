@@ -6,7 +6,7 @@ permalink: /tax/company-map
 
 This guide explains how a UK micro-entity company's Trade Control accounting data is projected for statutory accounts and Corporation Tax.
 
-The supplied company templates install working mappings. You normally need to change them only after customizing the [Category Tree](/cash/category-tree-getting-around) or adding Cash Codes.
+The supplied company templates install working mappings. You normally need to change them only after customizing the [Category Tree](/cash/categories/getting-around) or adding Cash Codes.
 
 ## Separate statutory outputs
 

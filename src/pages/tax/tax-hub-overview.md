@@ -28,7 +28,7 @@ VAT and sole-trader reporting are supported capabilities. Companies House filing
 
 ## How Tax Hub fits into Trade Control
 
-The [Cash Statement](/cash/cash-statement-overview) explains the operational accounting position. Tax Hub projects that accounting evidence into the structures required for a reporting regime, checks configuration, reconciles the projected figures and makes prepared information available for review.
+The [Cash Statement](/cash/statement/overview) explains the operational accounting position. Tax Hub projects that accounting evidence into the structures required for a reporting regime, checks configuration, reconciles the projected figures and makes prepared information available for review.
 
 The stages are distinct:
 
