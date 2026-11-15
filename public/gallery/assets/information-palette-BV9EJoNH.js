@@ -1,0 +1,1 @@
+var e=Object.freeze({networkGold:14991996,transientSignalTrail:16773823,transientSignalHalo:16756015,transientSignalCore:16775382});export{e as t};

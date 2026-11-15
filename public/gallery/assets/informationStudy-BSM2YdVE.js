@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill-P2Xu9kJm.js";import{a as e,c as t,n,o as r,s as i,t as a}from"./casting-pit-Dm72lS1v.js";var o={...a},s=r(document.querySelector(`#scene`),{background:197637}),c=i(o);n({world:s,membrane:c,parameters:o,root:document}),t(document,s,e),s.setCameraView(e.elevated),s.start();

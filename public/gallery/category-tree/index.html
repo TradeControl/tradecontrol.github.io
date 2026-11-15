@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Category Tree — Trade Control Gallery</title>
+    <script type="module" crossorigin src="../assets/categoryTree-D0cByr7T.js"></script>
+    <link rel="modulepreload" crossorigin href="../assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="../assets/OrbitControls-S-ObjP_U.js">
+    <link rel="modulepreload" crossorigin href="../assets/information-palette-BV9EJoNH.js">
+    <link rel="modulepreload" crossorigin href="../assets/casting-pit-Dm72lS1v.js">
+    <link rel="modulepreload" crossorigin href="../assets/tree-C9bRUfrR.js">
+    <link rel="modulepreload" crossorigin href="../assets/substrate-BoUZs-Tc.js">
+    <link rel="modulepreload" crossorigin href="../assets/superstrate-CfCUtqYC.js">
+    <link rel="stylesheet" crossorigin href="../assets/categoryTree-3ZI8mvK7.css">
+  </head>
+  <body class="controls-collapsed">
+    <main id="scene" aria-label="Category Tree interactive artwork"></main>
+
+    <button
+      id="composition-controls-toggle"
+      class="controls-toggle"
+      type="button"
+      aria-controls="composition-controls"
+      aria-expanded="false"
+      aria-label="Show controls"
+      title="Show controls"
+    ><span aria-hidden="true">&#x203a;</span></button>
+
+    <aside id="composition-controls" class="controls" aria-label="Category Tree composition controls" aria-hidden="true" inert>
+      <header>
+        <p>Trade Control Gallery · interactive artwork</p>
+        <h1>Category Tree <span>one living causal world</span></h1>
+      </header>
+      <p class="statement">Physical material rises through an engineered recursive organism while information descends, transforms and returns beneath an emergent sky.</p>
+
+      <fieldset id="composition-scene-controls" class="scene-controls">
+        <legend>Scenes</legend>
+      </fieldset>
+      <p class="mode-readout">Scene <output id="active-scene">loading</output></p>
+
+      <fieldset class="mode-switch">
+        <legend>Inspection mode</legend>
+        <button type="button" data-layer-mode="pit" aria-pressed="false">Pit</button>
+        <button type="button" data-layer-mode="tree" aria-pressed="false">Tree recursion</button>
+        <button type="button" data-layer-mode="universe-tree" aria-pressed="false">Universe + Tree</button>
+        <button type="button" data-layer-mode="cosmos-tree" aria-pressed="false">Cosmos + Tree</button>
+        <button type="button" data-layer-mode="complete" aria-pressed="true">Complete</button>
+      </fieldset>
+      <p class="mode-readout">Showing <output id="active-mode">Complete composition</output></p>
+
+      <details>
+        <summary>Terrain · invisible depth ownership</summary>
+        <label class="switch" for="composition-terrain-depth-visible"><span>Terrain depth ownership</span><input id="composition-terrain-depth-visible" type="checkbox" checked></label>
+        <dl class="stats" aria-label="Terrain depth ownership statistics">
+          <div><dt>State</dt><dd><output id="composition-terrain-depth-state">measuring</output></dd></div>
+          <div><dt>Coverage</dt><dd><output id="composition-terrain-depth-coverage">live radial well</output></dd></div>
+          <div><dt>Construction</dt><dd><output id="composition-terrain-depth-construction">0 colour · borrowed geometry</output></dd></div>
+        </dl>
+        <p class="seed">Substrate colour first · live membrane depth second · visible Tree, lava and Cosmos last</p>
+      </details>
+
+      <details>
+        <summary>Substrate · dark-matter sea</summary>
+        <label class="switch" for="composition-substrate-visible"><span>Dark-matter substrate</span><input id="composition-substrate-visible" type="checkbox" checked></label>
+        <div class="section-label">Placement</div>
+        <label class="control" for="composition-substrate-level"><span>Outer sea depth</span><output id="composition-substrate-level-value">1.55</output><input id="composition-substrate-level" type="range" min="1.2" max="2.4" step="0.05" value="1.55"></label>
+
+        <div class="section-label">Physical energy</div>
+        <label class="control" for="composition-substrate-swell-height"><span>Swell height</span><output id="composition-substrate-swell-height-value">1.10</output><input id="composition-substrate-swell-height" type="range" min="0.2" max="1.6" step="0.05" value="1.1"></label>
+        <label class="control" for="composition-substrate-energy"><span>Pressure energy</span><output id="composition-substrate-energy-value">1.25</output><input id="composition-substrate-energy" type="range" min="0.25" max="2" step="0.05" value="1.25"></label>
+        <label class="control" for="composition-substrate-crest-tension"><span>Crest tension</span><output id="composition-substrate-crest-tension-value">0.70</output><input id="composition-substrate-crest-tension" type="range" min="0" max="1" step="0.05" value="0.7"></label>
+        <label class="control" for="composition-substrate-cross-current"><span>Cross-current</span><output id="composition-substrate-cross-current-value">1.00</output><input id="composition-substrate-cross-current" type="range" min="0" max="1.5" step="0.05" value="1"></label>
+
+        <div class="section-label">Optical surface</div>
+        <label class="control" for="composition-substrate-fine-activity"><span>Fine activity</span><output id="composition-substrate-fine-activity-value">0.90</output><input id="composition-substrate-fine-activity" type="range" min="0" max="2" step="0.05" value="0.9"></label>
+        <label class="control" for="composition-substrate-reflection"><span>Pressure reflection</span><output id="composition-substrate-reflection-value">0.80</output><input id="composition-substrate-reflection" type="range" min="0" max="2" step="0.05" value="0.8"></label>
+
+        <div class="section-label">Motion</div>
+        <label class="control" for="composition-substrate-current-speed"><span>Current speed</span><output id="composition-substrate-current-speed-value">1.10</output><input id="composition-substrate-current-speed" type="range" min="0" max="2.5" step="0.05" value="1.1"></label>
+        <label class="switch" for="composition-substrate-freeze-motion"><span>Freeze motion</span><input id="composition-substrate-freeze-motion" type="checkbox"></label>
+        <div class="button-row"><button id="composition-substrate-reset" type="button">Reset substrate</button></div>
+        <dl class="stats" aria-label="Composition substrate statistics">
+          <div><dt>State</dt><dd><output id="composition-substrate-state">measuring</output></dd></div>
+          <div><dt>Depth contract</dt><dd><output id="composition-substrate-boundary">measuring</output></dd></div>
+          <div><dt>Construction</dt><dd><output id="composition-substrate-construction">shared procedural sea</output></dd></div>
+        </dl>
+        <p class="seed">One shared textureless surface · ordinary opaque depth · perimeter sunk beyond the visible world</p>
+      </details>
+
+      <details>
+        <summary>Composition · capillary supply</summary>
+        <label class="control" for="u-source-radius"><span>Confluence ring radius</span><output id="u-source-radius-value">13.00</output><input id="u-source-radius" type="range" min="9" max="16" step="0.25" value="13"></label>
+        <dl class="stats" aria-label="Composition capillary supply statistics">
+          <div><dt>Network</dt><dd><output id="composition-capillary-network-state">awaiting plexus</output></dd></div>
+          <div><dt>Upstream parcels</dt><dd><output id="composition-capillary-parcel-state">0 travelling</output></dd></div>
+          <div><dt>Handoffs</dt><dd><output id="composition-capillary-handoff-state">0 / 0 accepted</output></dd></div>
+          <div><dt>Mass continuity</dt><dd><output id="composition-capillary-mass-state">Δ +0.000 · synthetic 0</output></dd></div>
+          <div><dt>Molten domain</dt><dd><output id="composition-capillary-domain-state">54 × 54 · 384²</output></dd></div>
+        </dl>
+        <p class="seed">The whole hierarchical shared plexus is active; crossings are accepted. Capillaries carry the same parcels in the same molten field, with no synthetic mass or separate material.</p>
+      </details>
+
+      <details>
+        <summary>Composition · planting</summary>
+        <div class="section-label">Tree transform</div>
+        <label class="control" for="tree-scale"><span>Tree scale</span><output id="tree-scale-value">1.00</output><input id="tree-scale" type="range" min="0.90" max="1.30" step="0.01" value="1.00"></label>
+        <label class="control" for="tree-root-depth"><span>Root settlement</span><output id="tree-root-depth-value">0.00</output><input id="tree-root-depth" type="range" min="0" max="1" step="0.05" value="0"></label>
+        <label class="control" for="tree-orientation"><span>Tree orientation</span><output id="tree-orientation-value">0°</output><input id="tree-orientation" type="range" min="-180" max="180" step="1" value="0"></label>
+        <label class="switch" for="tree-planting-envelope"><span>Planting envelope diagnostic</span><input id="tree-planting-envelope" type="checkbox"></label>
+        <label class="switch" for="tree-root-guides"><span>Physical root guides</span><input id="tree-root-guides" type="checkbox"></label>
+        <dl class="stats" aria-label="Tree planting statistics">
+          <div><dt>Root anchor</dt><dd><output id="tree-root-anchor">0.00, -5.50, 0.00</output></dd></div>
+          <div><dt>Terrain contact</dt><dd><output id="tree-contact-state">measuring</output></dd></div>
+          <div><dt>Contact elevation</dt><dd><output id="tree-contact-relief">—</output></dd></div>
+          <div><dt>Physical roots</dt><dd><output id="tree-root-system">measuring</output></dd></div>
+          <div><dt>Root evidence</dt><dd><output id="tree-root-containment">measuring</output></dd></div>
+          <div><dt>Molten contact</dt><dd><output id="molten-contact-state">dry · 0 arcs · +0.00</output></dd></div>
+          <div><dt>Contact accounting</dt><dd><output id="molten-contact-accounting">0 diverted · 0 settled · 0 resident</output></dd></div>
+          <div><dt>Tree state</dt><dd><output id="tree-state">mature</output></dd></div>
+          <div><dt>Tree packets</dt><dd><output id="tree-packet-state">waiting</output></dd></div>
+          <div><dt>Junction</dt><dd><output id="tree-junction-state">waiting for cyan input</output></dd></div>
+          <div><dt>Tree render</dt><dd><output id="tree-render-state">1 pass</output></dd></div>
+        </dl>
+      </details>
+
+      <details>
+        <summary>Tree · physical uptake</summary>
+        <label class="switch" for="tree-physical-uptake-visible"><span>Show liquid uptake</span><input id="tree-physical-uptake-visible" type="checkbox" checked></label>
+        <dl class="stats" aria-label="Physical uptake statistics">
+          <div><dt>Uptake</dt><dd><output id="tree-physical-uptake-state">waiting for root contact</output></dd></div>
+          <div><dt>Accepted</dt><dd><output id="tree-physical-uptake-accounting">0 events · mass 0.000 · Δ 0.000</output></dd></div>
+          <div><dt>Traffic</dt><dd><output id="tree-physical-uptake-traffic">0 wakes · 0/12 routes · 0 unshown</output></dd></div>
+        </dl>
+        <p class="seed">Only consumed root-contact parcels enter this rim-matched molten flow. The shared information cadence gates presentation; it creates no mass, colour conversion, light spill or second return stream.</p>
+      </details>
+
+      <details>
+        <summary>Tree · recursion</summary>
+        <div id="tree-controls">
+          <div class="section-label">Form</div>
+          <label class="control" for="tree-crown-spread"><span>Crown spread</span><output id="tree-crown-spread-value">0.80</output><input id="tree-crown-spread" type="range" min="0.65" max="1.45" step="0.01" value="0.80"></label>
+          <label class="control" for="tree-vertical-rise"><span>Vertical rise</span><output id="tree-vertical-rise-value">0.95</output><input id="tree-vertical-rise" type="range" min="0.70" max="1.35" step="0.01" value="0.95"></label>
+          <label class="control" for="tree-asymmetry"><span>Asymmetry</span><output id="tree-asymmetry-value">0.68</output><input id="tree-asymmetry" type="range" min="0" max="1" step="0.01" value="0.68"></label>
+          <label class="control" for="tree-conduit-weight"><span>Conduit weight</span><output id="tree-conduit-weight-value">1.34</output><input id="tree-conduit-weight" type="range" min="0.75" max="1.85" step="0.01" value="1.34"></label>
+          <label class="control" for="tree-wind-sweep"><span>Wind sweep</span><output id="tree-wind-sweep-value">0.00</output><input id="tree-wind-sweep" type="range" min="-1.20" max="1.20" step="0.01" value="0"></label>
+
+          <div class="section-label">Material response</div>
+          <label class="control" for="tree-surface-relief"><span>Surface relief</span><output id="tree-surface-relief-value">0.10</output><input id="tree-surface-relief" type="range" min="0" max="0.45" step="0.01" value="0.10"></label>
+          <label class="control" for="tree-structural-response"><span>Rooted sway</span><output id="tree-structural-response-value">0.50</output><input id="tree-structural-response" type="range" min="0" max="0.65" step="0.01" value="0.50"></label>
+          <label class="control" for="tree-gust-interval-base"><span>Gust interval base</span><output id="tree-gust-interval-base-value">0–15 s</output><input id="tree-gust-interval-base" type="range" min="0" max="13" step="1" value="0"></label>
+          <label class="switch" for="tree-freeze-motion"><span>Freeze sway</span><input id="tree-freeze-motion" type="checkbox"></label>
+
+          <div class="section-label">Routed information</div>
+          <label class="control" for="tree-packet-speed"><span>Packet speed</span><output id="tree-packet-speed-value">1.55</output><input id="tree-packet-speed" type="range" min="0.50" max="3.00" step="0.05" value="1.55"></label>
+          <label class="control" for="tree-packet-frequency"><span>Packet frequency (/s)</span><output id="tree-packet-frequency-value">4.00</output><input id="tree-packet-frequency" type="range" min="0.05" max="11.00" step="0.01" value="4.00"></label>
+          <label class="control" for="tree-junction-circumference"><span>Rune circumference</span><output id="tree-junction-circumference-value">55%</output><input id="tree-junction-circumference" type="range" min="0.20" max="1.00" step="0.01" value="0.55"></label>
+
+          <div class="section-label">Structural growth</div>
+          <label class="control" for="tree-growth-tiers"><span>Growth tiers</span><output id="tree-growth-tiers-value">6</output><input id="tree-growth-tiers" type="range" min="0" max="8" step="1" value="6"></label>
+          <label class="control" for="tree-internal-router-tiers"><span>Internal router tiers</span><output id="tree-internal-router-tiers-value">4</output><input id="tree-internal-router-tiers" type="range" min="3" max="6" step="1" value="4"></label>
+          <div class="button-row">
+            <button id="tree-replay-growth" type="button">Replay growth</button>
+            <button id="tree-reset" type="button">Reset Tree</button>
+          </div>
+        </div>
+      </details>
+
+      <details>
+        <summary>Universe · physical contingency</summary>
+        <div id="universe-controls">
+          <div class="section-label">Shared membrane</div>
+          <label class="control" for="u-depth"><span>Depression depth</span><output id="u-depth-value">5.50</output><input id="u-depth" type="range" min="1" max="8" step="0.1" value="5.5"></label>
+          <label class="control" for="u-width"><span>Depression width</span><output id="u-width-value">3.80</output><input id="u-width" type="range" min="1.5" max="6" step="0.1" value="3.8"></label>
+          <label class="control" for="u-key-light"><span>Key light</span><output id="u-key-light-value">4.00</output><input id="u-key-light" type="range" min="0.5" max="8" step="0.1" value="4"></label>
+          <label class="control" for="u-exposure"><span>Exposure</span><output id="u-exposure-value">1.00</output><input id="u-exposure" type="range" min="0.5" max="1.8" step="0.05" value="1"></label>
+
+          <div class="section-label">Gate system</div>
+          <label class="control" for="u-gate-count"><span>Number of gates</span><output id="u-gate-count-value">4</output><input id="u-gate-count" type="range" min="2" max="8" step="1" value="4"></label>
+          <label class="control" for="u-stream-count"><span>Number of streams</span><output id="u-stream-count-value">12</output><input id="u-stream-count" type="range" min="6" max="18" step="1" value="12"></label>
+          <label class="control" for="u-emission-rate"><span>Peripheral inflow</span><output id="u-emission-rate-value">48</output><input id="u-emission-rate" type="range" min="12" max="96" step="1" value="48"></label>
+          <label class="control" for="u-lava-velocity"><span>Lava velocity</span><output id="u-lava-velocity-value">1.40</output><input id="u-lava-velocity" type="range" min="0.5" max="3" step="0.05" value="1.4"></label>
+          <label class="control" for="u-gate-cycle"><span>Gate cycle</span><output id="u-gate-cycle-value">11.00</output><input id="u-gate-cycle" type="range" min="5" max="20" step="0.5" value="11"></label>
+          <label class="control" for="u-phase-spread"><span>Phase spread</span><output id="u-phase-spread-value">0.78</output><input id="u-phase-spread" type="range" min="0" max="1" step="0.02" value="0.78"></label>
+          <label class="control" for="u-opening-duration"><span>Opening duration</span><output id="u-opening-duration-value">2.50</output><input id="u-opening-duration" type="range" min="1" max="5" step="0.25" value="2.5"></label>
+          <label class="control" for="u-release-threshold"><span>Release threshold / gate</span><output id="u-release-threshold-value">12</output><input id="u-release-threshold" type="range" min="4" max="40" step="1" value="12"></label>
+
+          <div class="section-label">Downstream physics</div>
+          <label class="control" for="u-gravity"><span>Gravity influence</span><output id="u-gravity-value">3.20</output><input id="u-gravity" type="range" min="0.5" max="7" step="0.1" value="3.2"></label>
+          <label class="control" for="u-drag"><span>Drag</span><output id="u-drag-value">0.32</output><input id="u-drag" type="range" min="0.05" max="1.2" step="0.01" value="0.32"></label>
+          <label class="control" for="u-interaction"><span>Interaction strength</span><output id="u-interaction-value">1.40</output><input id="u-interaction" type="range" min="0" max="2.5" step="0.05" value="1.4"></label>
+
+          <div class="section-label">Molten field</div>
+          <label class="control" for="u-persistence"><span>Persistence</span><output id="u-persistence-value">5.00</output><input id="u-persistence" type="range" min="1" max="12" step="0.25" value="5"></label>
+          <label class="control" for="u-deposition"><span>Deposition</span><output id="u-deposition-value">1.00</output><input id="u-deposition" type="range" min="0.25" max="2.5" step="0.05" value="1"></label>
+          <label class="control" for="u-molten-intensity"><span>Molten intensity</span><output id="u-molten-intensity-value">0.85</output><input id="u-molten-intensity" type="range" min="0.35" max="2" step="0.05" value="0.85"></label>
+          <label class="control" for="u-threshold"><span>Reconstruction threshold</span><output id="u-threshold-value">0.10</output><input id="u-threshold" type="range" min="0.02" max="0.4" step="0.01" value="0.1"></label>
+
+          <label class="switch" for="u-packet-diagnostics"><span>Packet diagnostics</span><input id="u-packet-diagnostics" type="checkbox"></label>
+          <label class="switch" for="u-diagnostic"><span>Membrane wireframe</span><input id="u-diagnostic" type="checkbox"></label>
+          <label class="switch" for="u-velocity-vectors"><span>Velocity vectors</span><input id="u-velocity-vectors" type="checkbox"></label>
+          <div class="button-row">
+            <button id="u-reset" type="button">Reset process</button>
+            <button id="u-reseed" type="button">Reseed feeds</button>
+          </div>
+          <p class="seed">Layout seed <output id="u-seed-value">1</output></p>
+          <div class="section-label source-heading"><span>Sluice gates</span><span>state</span></div>
+          <ul class="source-key" id="u-source-key"></ul>
+          <p class="seed">Rim reservoir <output id="u-reservoir-count">0</output></p>
+          <dl class="stats" aria-label="Physical simulation statistics">
+            <div><dt>Parcels</dt><dd id="u-parcel-count">0 / 1000</dd></div>
+            <div><dt>Neighbour pairs</dt><dd id="u-interaction-count">0</dd></div>
+            <div><dt>Cross-source pairs</dt><dd id="u-cross-source-count">0</dd></div>
+            <div><dt>Reconstruction</dt><dd id="u-reconstruction-time">0.00 ms</dd></div>
+            <div><dt>Simulation</dt><dd id="u-simulation-time">0.00 ms</dd></div>
+          </dl>
+        </div>
+      </details>
+
+      <details>
+        <summary>Cosmos · generative order</summary>
+        <div id="cosmos-controls">
+          <div class="section-label">Cosmic circuitry</div>
+          <label class="control" for="c-intensity"><span>Circuitry intensity</span><output id="c-intensity-value">0.20</output><input id="c-intensity" type="range" min="0.05" max="1.5" step="0.05" value="0.2"></label>
+          <label class="control" for="c-arterial-connectivity"><span>Arterial connectivity</span><output id="c-arterial-connectivity-value">1.00</output><input id="c-arterial-connectivity" type="range" min="0" max="1" step="0.01" value="1"></label>
+          <label class="control" for="c-district-density"><span>District density</span><output id="c-district-density-value">0.60</output><input id="c-district-density" type="range" min="0" max="1" step="0.01" value="0.6"></label>
+          <label class="control" for="c-intricacy"><span>Subdivision depth</span><output id="c-intricacy-value">7</output><input id="c-intricacy" type="range" min="3" max="7" step="1" value="7"></label>
+          <label class="control" for="c-district-footprint"><span>District footprint</span><output id="c-district-footprint-value">1.87</output><input id="c-district-footprint" type="range" min="0.75" max="2.25" step="0.01" value="1.87"></label>
+          <label class="control" for="c-territory-x"><span>Territory sample X</span><output id="c-territory-x-value">0.00</output><input id="c-territory-x" type="range" min="-8" max="8" step="0.25" value="0"></label>
+          <label class="control" for="c-territory-z"><span>Territory sample Z</span><output id="c-territory-z-value">4.00</output><input id="c-territory-z" type="range" min="-8" max="8" step="0.25" value="4"></label>
+          <label class="control" for="c-surface-binding"><span>Surface binding</span><output id="c-surface-binding-value">1.00</output><input id="c-surface-binding" type="range" min="0" max="1" step="0.01" value="1"></label>
+
+          <div class="section-label">Communication</div>
+          <label class="control" for="c-signal-density"><span>Communication density</span><output id="c-signal-density-value">136</output><input id="c-signal-density" type="range" min="0" max="140" step="1" value="136"></label>
+          <label class="control" for="c-signal-speed"><span>Communication speed</span><output id="c-signal-speed-value">3.75</output><input id="c-signal-speed" type="range" min="0.25" max="10" step="0.25" value="3.75"></label>
+          <label class="control" for="c-signal-brightness"><span>Communication brightness</span><output id="c-signal-brightness-value">0.25</output><input id="c-signal-brightness" type="range" min="0.2" max="3" step="0.05" value="0.25"></label>
+          <div class="button-row">
+            <button id="c-reset" type="button">Reset signals</button>
+            <button id="c-reseed" type="button">Reseed network</button>
+          </div>
+          <p class="seed">Network seed <output id="c-seed-value">2</output></p>
+          <dl class="stats" aria-label="Network statistics">
+            <div><dt>Nodes</dt><dd id="c-node-count">0</dd></div>
+            <div><dt>Connections</dt><dd id="c-edge-count">0</dd></div>
+            <div><dt>Signals</dt><dd id="c-pulse-count">0</dd></div>
+          </dl>
+        </div>
+      </details>
+
+      <details>
+        <summary>Superstrate · causal confluence</summary>
+        <label class="switch" for="composition-superstrate-visible"><span>Show metaphysical field</span><input id="composition-superstrate-visible" type="checkbox" checked></label>
+
+        <div class="section-label">Emergence</div>
+        <label class="control" for="composition-superstrate-presence"><span>Presence</span><output id="composition-superstrate-presence-value">0.52</output><input id="composition-superstrate-presence" type="range" min="0" max="1.4" step="0.01" value="0.52"></label>
+        <label class="control" for="composition-superstrate-breath"><span>Breath</span><output id="composition-superstrate-breath-value">0.36</output><input id="composition-superstrate-breath" type="range" min="0" max="1.2" step="0.01" value="0.36"></label>
+        <label class="control" for="composition-superstrate-coherence"><span>Coherence</span><output id="composition-superstrate-coherence-value">0.56</output><input id="composition-superstrate-coherence" type="range" min="0" max="1" step="0.01" value="0.56"></label>
+        <label class="control" for="composition-superstrate-confluence"><span>Confluence</span><output id="composition-superstrate-confluence-value">0.54</output><input id="composition-superstrate-confluence" type="range" min="0" max="1" step="0.01" value="0.54"></label>
+
+        <div class="section-label">Causal magnets</div>
+        <label class="control" for="composition-superstrate-substrate-magnet"><span>Substrate</span><output id="composition-superstrate-substrate-magnet-value">0.24</output><input id="composition-superstrate-substrate-magnet" type="range" min="0" max="1" step="0.01" value="0.24"></label>
+        <label class="control" for="composition-superstrate-physical-magnet"><span>Physical</span><output id="composition-superstrate-physical-magnet-value">0.20</output><input id="composition-superstrate-physical-magnet" type="range" min="0" max="1" step="0.01" value="0.20"></label>
+        <label class="control" for="composition-superstrate-information-magnet"><span>Information</span><output id="composition-superstrate-information-magnet-value">0.28</output><input id="composition-superstrate-information-magnet" type="range" min="0" max="1" step="0.01" value="0.28"></label>
+        <label class="control" for="composition-superstrate-living-magnet"><span>Living</span><output id="composition-superstrate-living-magnet-value">0.26</output><input id="composition-superstrate-living-magnet" type="range" min="0" max="1" step="0.01" value="0.26"></label>
+
+        <label class="switch" for="composition-superstrate-freeze-motion"><span>Freeze emergence</span><input id="composition-superstrate-freeze-motion" type="checkbox"></label>
+        <fieldset class="superstrate-view-switch">
+          <legend>Field isolation</legend>
+          <button type="button" data-superstrate-field-view="complete" aria-pressed="true">All fields</button>
+          <button type="button" data-superstrate-field-view="substrate" aria-pressed="false">Substrate</button>
+          <button type="button" data-superstrate-field-view="physical" aria-pressed="false">Physical</button>
+          <button type="button" data-superstrate-field-view="information" aria-pressed="false">Information</button>
+          <button type="button" data-superstrate-field-view="living" aria-pressed="false">Living</button>
+          <button type="button" data-superstrate-field-view="confluence" aria-pressed="false">Confluence</button>
+        </fieldset>
+        <div class="button-row"><button id="composition-superstrate-reset" type="button">Reset superstrate</button></div>
+        <dl class="stats" aria-label="Composition superstrate statistics">
+          <div><dt>State</dt><dd><output id="composition-superstrate-state">emerging</output></dd></div>
+          <div><dt>Fields</dt><dd><output id="composition-superstrate-fields">4 causes + 1 confluence</output></dd></div>
+          <div><dt>Construction</dt><dd><output id="composition-superstrate-construction">1 shell · 0 textures</output></dd></div>
+        </dl>
+        <p class="seed">Four situated causal fields meet in one nonlinear confluence · no stars · no image textures · no independent light</p>
+      </details>
+
+      <fieldset class="camera-controls">
+        <legend>Camera</legend>
+        <button type="button" data-view="composition">Composition</button>
+        <button type="button" data-view="elevated">Elevated</button>
+        <button type="button" data-view="root">Well / root</button>
+        <button type="button" data-view="contact">Contact</button>
+        <button type="button" data-view="subterrain">Subterrain</button>
+        <button type="button" data-view="supply-plexus">Supply plexus</button>
+      </fieldset>
+      <p class="hint">One world · emergent superstrate · dark substrate · colourless terrain depth · planted roots · live molten well</p>
+    </aside>
+
+  </body>
+</html>
