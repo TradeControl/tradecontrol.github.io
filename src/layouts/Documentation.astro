@@ -1,53 +1,31 @@
 ---
-import "../styles/main.scss";
-import Header from "../components/Header.astro";
-import Footer from "../components/Footer.astro";
-import Nav_Sidebar from "../components/Nav_Sidebar.astro";
+import BaseLayout from "./BaseLayout.astro";
+import DocsSidebar from "../components/DocsSidebar.astro";
 
 const { frontmatter } = Astro.props;
+const isGallery = Astro.url.pathname === "/docs/gallery" || Astro.url.pathname === "/docs/gallery/";
 ---
 
-<!DOCTYPE html>
-<html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="description" content="Astro description" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="generator" content={Astro.generator} />
-
-		<link rel="stylesheet" href="/katex/katex.min.css" />
-
-		<script src="/katex/katex.min.js" defer></script>
-		<script src="/katex/auto-render.min.js" defer></script>
-		<script src="/scripts/katex-init.js" type="module" defer></script>
-
-
-		<title>{frontmatter.title}</title>
-
-		<!-- Disabled pending future development
-		<script type="module">
-			import "../scripts/mermaid-client-entry.js";
-		</script> 
-		-->
-	</head>
-	<body>
-		<Header />
-		<div id="doc-wrapper">
-			<Nav_Sidebar />
-			<div id="tc-main">
-				<h1>{frontmatter.title}</h1>
-				<slot />
-			</div>
-		</div>
-		<Footer />
-	</body>
-</html>
-
-<style>
-	#doc-wrapper {
-		display: flex;
-		flex-wrap: nowrap;
-		max-width: 100vw !important;
-	}
-</style>
+<BaseLayout title={frontmatter.title} bodyClass={isGallery ? "gallery-page" : "documentation-page"}>
+  <div class:list={["site-frame", isGallery && "site-frame--gallery"]}>
+    {!isGallery && <DocsSidebar />}
+    <main id="tc-main" class:list={["document-main", isGallery && "gallery-main"]}>
+      {isGallery ? (
+        <>
+          <h1>{frontmatter.title}</h1>
+          <slot />
+        </>
+      ) : (
+        <>
+          <header class="document-header">
+            <p>Trade Control documentation</p>
+            <h1>{frontmatter.title}</h1>
+          </header>
+          <article class="document-body">
+            <slot />
+          </article>
+        </>
+      )}
+    </main>
+  </div>
+</BaseLayout>

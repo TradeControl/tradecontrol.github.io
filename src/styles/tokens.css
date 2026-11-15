@@ -1,0 +1,23 @@
+:root {
+  color-scheme: dark;
+  --tc-canvas: #07090c;
+  --tc-surface: #0c1015;
+  --tc-surface-raised: #11171d;
+  --tc-surface-soft: #151b21;
+  --tc-text: #ece6db;
+  --tc-text-soft: #b6b0a6;
+  --tc-text-muted: #7f8588;
+  --tc-line: rgba(236, 230, 219, 0.14);
+  --tc-line-strong: rgba(215, 170, 85, 0.34);
+  --tc-gold: #d7aa55;
+  --tc-gold-bright: #edc878;
+  --tc-cyan: #39c6e6;
+  --tc-orange: #eb7d31;
+  --tc-danger: #e86a55;
+  --tc-max: 1680px;
+  --tc-reading: 76ch;
+  --tc-header-height: 76px;
+  --tc-radius: 2px;
+  --tc-font: "Segoe UI Variable", "Aptos", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --tc-font-mono: "Cascadia Code", "SFMono-Regular", Consolas, monospace;
+}

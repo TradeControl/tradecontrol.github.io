@@ -1,0 +1,47 @@
+---
+import { headerLinks, navigationSections } from "../data/navigation";
+
+const path = Astro.url.pathname;
+const isActive = (href: string) => href !== "/" && (path === href || path.startsWith(`${href}/`));
+const mobileSectionId = (label: string) => `mobile-${label.toLowerCase().replaceAll(" ", "-")}`;
+---
+
+<header class="site-header">
+  <a class="skip-link" href="#tc-main">Skip to content</a>
+  <div class="site-header__inner">
+    <a class="brand" href="/" aria-label="Trade Control home">
+      <img src="/images/icon.svg" alt="" width="38" height="38" />
+      <span class="brand__name">Trade <strong>Control</strong></span>
+      <span class="brand__mode">ERP reimagined</span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary navigation">
+      {headerLinks.map((item) => (
+        <a href={item.href} aria-current={isActive(item.href) ? "page" : undefined}>{item.label}</a>
+      ))}
+      <a class="primary-nav__github" href="https://github.com/tradecontrol/" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+
+    <details class="mobile-nav">
+      <summary aria-label="Open navigation"><span>Menu</span></summary>
+      <nav aria-label="Mobile navigation">
+        {navigationSections.map((section) => (
+          <section aria-labelledby={mobileSectionId(section.label)}>
+            <h2 id={mobileSectionId(section.label)}>{section.label}</h2>
+            {section.items.map((item) => (
+              <a
+                href={item.href}
+                aria-label={item.label}
+                target={item.external ? "_blank" : undefined}
+                rel={item.external ? "noopener" : undefined}
+                aria-current={!item.external && isActive(item.href) ? "page" : undefined}
+              >
+                {item.label}
+              </a>
+            ))}
+          </section>
+        ))}
+      </nav>
+    </details>
+  </div>
+</header>

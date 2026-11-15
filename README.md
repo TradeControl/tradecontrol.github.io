@@ -1,13 +1,22 @@
+# Trade Control Site
 
-# Trade Control Web Site
+The next Trade Control website, rebuilt as a static Astro site while preserving the existing documentation, screenshots and route structure.
 
-The tradecontrol.online website is provided by [Github Pages](https://pages.github.com/).
+## Local development
 
-## Licence
+The site targets Node 24 (see `.nvmrc`).
 
-The Trade Control Code licence is issued by Trade Control Ltd under a [GNU General Public Licence v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html) 
+```sh
+npm install
+npm run dev
+```
 
+The production build is written to `dist/`:
 
+```sh
+npm run build
+npm run preview
+```
 
-
+The repository is intentionally private while the new visual system is reviewed. Publishing configuration will be added separately from the design migration.
 

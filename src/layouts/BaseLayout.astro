@@ -1,0 +1,41 @@
+---
+import "../styles/tokens.css";
+import "../styles/global.css";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+
+interface Props {
+  title: string;
+  description?: string;
+  bodyClass?: string;
+}
+
+const {
+  title,
+  description = "Trade Control documentation, proofs and conceptual gallery.",
+  bodyClass = "",
+} = Astro.props;
+const pageTitle = title === "TRADE CONTROL" ? "Trade Control" : `${title} · Trade Control`;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="theme-color" content="#07090c" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/katex/katex.min.css" />
+    <script src="/katex/katex.min.js" defer></script>
+    <script src="/katex/auto-render.min.js" defer></script>
+    <script src="/scripts/katex-init.js" type="module" defer></script>
+    <title>{pageTitle}</title>
+  </head>
+  <body class={bodyClass}>
+    <SiteHeader />
+    <slot />
+    <SiteFooter />
+  </body>
+</html>

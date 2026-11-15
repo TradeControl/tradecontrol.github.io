@@ -1,7 +1,11 @@
 {
-  "name": "",
+  "name": "tradecontrol.github.io",
+  "version": "0.1.0",
+  "private": true,
   "type": "module",
-  "version": "0.0.1",
+  "engines": {
+    "node": ">=24.0.0"
+  },
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
@@ -10,9 +14,6 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^5.17.3"
-  },
-  "devDependencies": {
-    "sass": "^1.96.0"
+    "astro": "^7.4.12"
   }
 }

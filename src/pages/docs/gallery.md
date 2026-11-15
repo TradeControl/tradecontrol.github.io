@@ -147,10 +147,60 @@ permalink: /docs/gallery
           </p>
           <nav class="tc-gallery__actions" aria-label="Category Tree live composition links">
             <a class="tc-gallery__action tc-gallery__action--primary" href="/gallery/category-tree/index.html" target="_blank" rel="noopener">Enter the live work</a>
+            <a class="tc-gallery__action tc-gallery__action--secondary" href="#category-tree-studies">Studies</a>
             <a href="https://github.com/TradeControl/gallery" target="_blank" rel="noopener">View source</a>
           </nav>
         </div>
       </article>
+    </div>
+  </section>
+  <section class="tc-gallery__studies" id="category-tree-studies" aria-labelledby="category-tree-studies-title">
+    <header class="tc-gallery__section-header">
+      <p class="tc-gallery__eyebrow">Category Tree · Open studio</p>
+      <h2 id="category-tree-studies-title">Component studies</h2>
+      <p>
+        These are working instruments rather than lesser artworks. Their controls
+        remain visible so their form, energy and causal boundaries can be examined
+        directly. Together they reveal how the completed composition was assembled.
+      </p>
+    </header>
+    <div class="tc-gallery__study-grid">
+      <a class="tc-gallery__study-card" href="/gallery/studies/physical-layer/index.html" target="_blank" rel="noopener">
+        <span class="tc-gallery__study-index">S1</span>
+        <span class="tc-gallery__study-name">Physical layer</span>
+        <span class="tc-gallery__study-description">Gravity, molten transport and capillary supply.</span>
+        <span class="tc-gallery__study-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="tc-gallery__study-card" href="/gallery/studies/information-layer/index.html" target="_blank" rel="noopener">
+        <span class="tc-gallery__study-index">S2</span>
+        <span class="tc-gallery__study-name">Information layer</span>
+        <span class="tc-gallery__study-description">Clean lines, packets and generative order.</span>
+        <span class="tc-gallery__study-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="tc-gallery__study-card" href="/gallery/studies/tree/index.html" target="_blank" rel="noopener">
+        <span class="tc-gallery__study-index">S3</span>
+        <span class="tc-gallery__study-name">Tree</span>
+        <span class="tc-gallery__study-description">Recursion, transduction and rooted motion.</span>
+        <span class="tc-gallery__study-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="tc-gallery__study-card" href="/gallery/studies/substrate/index.html" target="_blank" rel="noopener">
+        <span class="tc-gallery__study-index">S4</span>
+        <span class="tc-gallery__study-name">Substrate</span>
+        <span class="tc-gallery__study-description">An energetic sea developed away from the well.</span>
+        <span class="tc-gallery__study-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="tc-gallery__study-card" href="/gallery/studies/superstrate/index.html" target="_blank" rel="noopener">
+        <span class="tc-gallery__study-index">S5</span>
+        <span class="tc-gallery__study-name">Superstrate</span>
+        <span class="tc-gallery__study-description">Five fields meeting as metaphysical weather.</span>
+        <span class="tc-gallery__study-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="tc-gallery__study-card" href="/gallery/studies/early-unification/index.html" target="_blank" rel="noopener">
+        <span class="tc-gallery__study-index">S6</span>
+        <span class="tc-gallery__study-name">Early unification</span>
+        <span class="tc-gallery__study-description">Universe and Cosmos sharing one membrane.</span>
+        <span class="tc-gallery__study-arrow" aria-hidden="true">↗</span>
+      </a>
     </div>
   </section>
   <section class="tc-gallery__still-works" aria-labelledby="still-works-title">
@@ -313,10 +363,12 @@ permalink: /docs/gallery
     </article>
   </section>
   <footer class="tc-gallery__continuation">
-    <p class="tc-gallery__eyebrow">Becoming an exhibition</p>
+    <p class="tc-gallery__eyebrow">Prelude</p>
     <p>
-      The gallery will grow by adding new still works and by allowing some works
-      to enter time. Its final form will be earned one composition at a time.
+      These first four works form a prelude. The gallery's central visual territory
+      lies in the triadic <strong>Object–Subject–Project</strong> schema established by
+      <a href="https://github.com/iamonnox/papers/blob/main/SPO/production-theory.md" target="_blank" rel="noopener noreferrer">Production Theory</a>,
+      and in the functions and concepts through which that structure becomes a working system.
     </p>
   </footer>
 </div>
@@ -400,13 +452,13 @@ permalink: /docs/gallery
 
   #tc-main .tc-gallery h2 {
     margin: .3rem 0 1rem;
-    font-size: clamp(2rem, 5vw, 4.7rem) !important;
+    font-size: clamp(2rem, 3.4vw, 3.8rem) !important;
     line-height: .98;
   }
 
   #tc-main .tc-gallery h3 {
     margin: .15rem 0 .35rem;
-    font-size: clamp(1.45rem, 3vw, 2.45rem) !important;
+    font-size: clamp(1.35rem, 2vw, 2rem) !important;
     line-height: 1.08 !important;
   }
 
@@ -460,7 +512,7 @@ permalink: /docs/gallery
   #tc-main .tc-gallery__statement {
     max-width: 35ch !important;
     color: var(--gallery-text) !important;
-    font-size: clamp(1.2rem, 2.4vw, 2rem);
+    font-size: clamp(1.08rem, 1.4vw, 1.25rem);
     line-height: 1.35;
   }
 
@@ -484,7 +536,7 @@ permalink: /docs/gallery
 
   #tc-main .tc-gallery__method h2,
   #tc-main .tc-gallery__section-header h2 {
-    font-size: clamp(1.8rem, 4vw, 3.6rem) !important;
+    font-size: clamp(1.7rem, 2.7vw, 2.8rem) !important;
   }
 
   #tc-main .tc-gallery__stages {
@@ -533,7 +585,7 @@ permalink: /docs/gallery
   #tc-main .tc-gallery__work-intro {
     justify-self: end;
     color: var(--gallery-text) !important;
-    font-size: clamp(1.05rem, 2vw, 1.35rem);
+    font-size: clamp(1.02rem, 1.25vw, 1.2rem);
     line-height: 1.5;
   }
 
@@ -631,6 +683,20 @@ permalink: /docs/gallery
     text-decoration: none !important;
   }
 
+  #tc-main .tc-gallery a.tc-gallery__action--secondary {
+    padding: .48rem .9rem;
+    background: rgba(215, 170, 85, .06);
+    border: 1px solid rgba(215, 170, 85, .55);
+    text-decoration: none !important;
+  }
+
+  #tc-main .tc-gallery a.tc-gallery__action--secondary:hover,
+  #tc-main .tc-gallery a.tc-gallery__action--secondary:focus-visible {
+    color: #f0cf8c !important;
+    background: rgba(215, 170, 85, .13);
+    border-color: rgba(229, 189, 112, .9);
+  }
+
   #tc-main .tc-gallery__word-picture {
     margin-top: 1.5rem;
     border-top: 1px solid rgba(255, 255, 255, .1);
@@ -680,6 +746,72 @@ permalink: /docs/gallery
     margin-bottom: clamp(2.5rem, 6vw, 5rem);
   }
 
+  #tc-main .tc-gallery__studies {
+    scroll-margin-top: 6rem;
+    padding: clamp(4rem, 8vw, 8rem) clamp(.25rem, 3vw, 3rem);
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+  }
+
+  #tc-main .tc-gallery__study-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    padding: 1px;
+    background: rgba(255, 255, 255, .1);
+  }
+
+  #tc-main .tc-gallery a.tc-gallery__study-card {
+    position: relative;
+    min-height: 185px;
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    padding: 1.35rem 3rem 1.35rem 1.35rem;
+    background:
+      radial-gradient(circle at 100% 0%, rgba(57, 198, 230, .08), transparent 11rem),
+      linear-gradient(150deg, rgba(16, 22, 28, .98), rgba(8, 11, 15, .99));
+    text-decoration: none !important;
+    transition: background .2s ease, box-shadow .2s ease;
+  }
+
+  #tc-main .tc-gallery a.tc-gallery__study-card:hover,
+  #tc-main .tc-gallery a.tc-gallery__study-card:focus-visible {
+    outline: none;
+    background:
+      radial-gradient(circle at 100% 0%, rgba(57, 198, 230, .16), transparent 12rem),
+      linear-gradient(150deg, rgba(20, 27, 34, .99), rgba(9, 13, 17, .99));
+    box-shadow: inset 0 0 0 1px rgba(57, 198, 230, .42);
+  }
+
+  #tc-main .tc-gallery__study-index {
+    color: var(--gallery-gold);
+    font-size: .7rem;
+    font-weight: 600;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+  }
+
+  #tc-main .tc-gallery__study-name {
+    color: var(--gallery-text);
+    font-size: clamp(1.12rem, 1.5vw, 1.35rem);
+    font-weight: 500;
+  }
+
+  #tc-main .tc-gallery__study-description {
+    max-width: 32ch;
+    margin-top: auto;
+    color: var(--gallery-muted);
+    line-height: 1.45;
+  }
+
+  #tc-main .tc-gallery__study-arrow {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.35rem;
+    color: var(--gallery-cyan);
+    font-size: 1rem;
+  }
+
   #tc-main .tc-gallery__single {
     display: grid;
     grid-template-columns: minmax(320px, 1.08fr) minmax(300px, .92fr);
@@ -710,7 +842,7 @@ permalink: /docs/gallery
     max-width: 48ch;
     margin-inline: auto !important;
     color: var(--gallery-text) !important;
-    font-size: clamp(1.05rem, 2vw, 1.4rem);
+    font-size: clamp(1.02rem, 1.25vw, 1.2rem);
   }
 
   #tc-main .tc-gallery__continuation .tc-gallery__eyebrow {
@@ -734,6 +866,10 @@ permalink: /docs/gallery
     #tc-main .tc-gallery__single:nth-of-type(even) .tc-gallery__media {
       order: 0;
     }
+
+    #tc-main .tc-gallery__study-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
   }
 
   @media (max-width: 640px) {
@@ -750,6 +886,10 @@ permalink: /docs/gallery
       grid-template-columns: 1fr;
     }
 
+    #tc-main .tc-gallery__study-grid {
+      grid-template-columns: 1fr;
+    }
+
     #tc-main .tc-gallery__stages li {
       min-height: 120px;
     }
@@ -761,6 +901,10 @@ permalink: /docs/gallery
     #tc-main .tc-gallery__panel-body,
     #tc-main .tc-gallery__single-body {
       padding: 1.25rem;
+    }
+
+    #tc-main .tc-gallery a.tc-gallery__study-card {
+      min-height: 150px;
     }
   }
 </style>
