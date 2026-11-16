@@ -24,7 +24,7 @@ You can then tailor the structure to match your business without losing clarity.
 See: [**Business Node Initialization → Templates**](/admin/admin-manager-init) for how templates are selected and what they install.
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-settings.png" alt="Cash Statement Settings worksheet"
+  <img src="/images/cash-statement/cash-flow-settings.png" alt="Cash Statement Settings worksheet"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -42,7 +42,7 @@ It relies on:
 If the Reconciliation status is `WARN` or `FAIL`, do not change transactions first. Validate configuration and opening balances first.
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-reconciliation.png" alt="Cash Flow reconciliation worksheet (annual bridge)"
+  <img src="/images/cash-statement/cash-flow-reconciliation.png" alt="Cash Flow reconciliation worksheet (annual bridge)"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -131,7 +131,7 @@ What to use totals for:
 - Any “headline” measure that should follow from your structure rather than from a fixed template
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-totals.png" alt="Cash Flow Statement Tax totals block"
+  <img src="/images/cash-statement/cash-flow-totals.png" alt="Cash Flow Statement Tax totals block"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -161,7 +161,7 @@ Key points:
 - If an expression cannot be evaluated (for example due to missing references or syntax), it will be flagged so it can be corrected.
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-expressions.png" alt="Cash Flow Statement expressions block"
+  <img src="/images/cash-statement/cash-flow-expressions.png" alt="Cash Flow Statement expressions block"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 

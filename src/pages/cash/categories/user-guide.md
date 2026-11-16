@@ -31,7 +31,7 @@ In short, configure Categories to tell the system “how your business works,”
 Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-desktop.png" alt="Category Tree desktop mode"
+  <img src="/images/category-tree/category-tree-desktop.png" alt="Category Tree desktop mode"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -84,7 +84,7 @@ Background: [Classifying Cash Transactions](../articles/tc_cash_codes)
 Screenshot:
 
 <div style="max-width: 800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-disconnected.png" alt="Disconnected categories"
+  <img src="/images/category-tree/category-tree-disconnected.png" alt="Disconnected categories"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -99,7 +99,7 @@ Screenshot:
 Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-primary-total.png" alt="Set Primary Totals"
+  <img src="/images/category-tree/category-tree-primary-total.png" alt="Set Primary Totals"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -111,7 +111,7 @@ Screenshot:
 Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-add-cash-code.png" alt="Add a new Cash Code"
+  <img src="/images/category-tree/category-tree-add-cash-code.png" alt="Add a new Cash Code"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -124,7 +124,7 @@ Screenshot:
 Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-disable.png" alt="Enable/disable hierarchies"
+  <img src="/images/category-tree/category-tree-disable.png" alt="Enable/disable hierarchies"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -137,7 +137,7 @@ Screenshot:
 Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-expressions.png" alt="Cash expressions"
+  <img src="/images/category-tree/category-tree-expressions.png" alt="Cash expressions"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 

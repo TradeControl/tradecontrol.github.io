@@ -30,7 +30,7 @@ The [Initialisation Process](/admin/admin-manager-init) installs a classificatio
 
 <div style="max-width: 1200px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
     <a href="/cash/cash-polarity" title="Theoretical background — click to explore" >
-      <img src="/images/category-tree-overview.png" alt="Category Tree desktop mode"
+      <img src="/images/category-tree/category-tree-overview.png" alt="Category Tree desktop mode"
            style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
     </a>
 </div>

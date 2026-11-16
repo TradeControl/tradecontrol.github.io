@@ -17,14 +17,14 @@ The Category Tree is where you configure your business structure: Totals (roll-u
 - Desktop: split layout with Tree on the left and Details/Forms on the right.
   
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-desktop.png" alt="Category Tree desktop mode"
+  <img src="/images/category-tree/category-tree-desktop.png" alt="Category Tree desktop mode"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
 - Mobile: single pane with a context-aware action bar.
 
 <div style="max-width: 400px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-mobile.png" alt="Category Tree mobile mode"
+  <img src="/images/category-tree/category-tree-mobile.png" alt="Category Tree mobile mode"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -65,7 +65,7 @@ Jump to:
   - Screenshot:
 
 <div style="max-width: 600px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-anatomy.png" alt="Category Tree anatomy"
+  <img src="/images/category-tree/category-tree-anatomy.png" alt="Category Tree anatomy"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -75,7 +75,7 @@ Jump to:
   - Screenshot:
 
 <div style="max-width: 800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-details-pane.png" alt="details pane"
+  <img src="/images/category-tree/category-tree-details-pane.png" alt="details pane"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -83,7 +83,7 @@ Jump to:
   - Context-aware buttons (View always; Edit/Delete/Toggle/Move if admin and applicable).
 
 <div style="max-width: 400px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-mobile-action-bar.png" alt="mobile action bar"
+  <img src="/images/category-tree/category-tree-mobile-action-bar.png" alt="mobile action bar"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 

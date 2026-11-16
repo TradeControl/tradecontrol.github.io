@@ -11,6 +11,12 @@ export type NavigationSection = {
 
 export const navigationSections: NavigationSection[] = [
   {
+    label: "Trade Control",
+    items: [
+      { label: "About Trade Control", href: "/about" },
+    ],
+  },
+  {
     label: "Documentation",
     items: [
       { label: "Administration", href: "/admin/admin-manager-overview" },
@@ -40,6 +46,7 @@ export const navigationSections: NavigationSection[] = [
   },
 ];
 export const headerLinks: NavigationItem[] = [
+  { label: "About", href: "/about" },
   { label: "Documentation", href: "/admin/admin-manager-overview" },
   { label: "Instructions", href: "/cash/cash-configuration" },
   { label: "Developments", href: "/dev" },

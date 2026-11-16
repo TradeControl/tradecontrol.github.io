@@ -8,11 +8,11 @@ permalink: /
     <picture>
       <source
         type="image/webp"
-        srcset="/images/homepage-cover-960.webp 960w, /images/homepage-cover-1280.webp 1280w"
+        srcset="/images/homepage/homepage-cover-960.webp 960w, /images/homepage/homepage-cover-1280.webp 1280w"
         sizes="(max-width: 720px) calc(100vw - 2rem), (max-width: 1360px) calc(100vw - 12rem), 1240px"
       />
       <img
-        src="/images/homepage-cover.png"
+        src="/images/homepage/homepage-cover.png"
         alt="A Trade Control node"
         width="1536"
         height="1024"

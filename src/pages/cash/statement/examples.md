@@ -17,42 +17,42 @@ The screenshots correspond to the Excel output produced by the Cash Statement ge
 ## Cash Flow sheet: Trade example
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-totals.png" alt="Cash Flow Statement Trade section"
+  <img src="/images/cash-statement/cash-flow-totals.png" alt="Cash Flow Statement Trade section"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
 ## Cash Flow sheet: Summary example
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-summary.png" alt="Cash Flow Statement Summary block"
+  <img src="/images/cash-statement/cash-flow-summary.png" alt="Cash Flow Statement Summary block"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
 ## Cash Flow sheet: VAT totals example
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-vat-totals.png" alt="Cash Flow Statement Tax totals block"
+  <img src="/images/cash-statement/cash-flow-vat-totals.png" alt="Cash Flow Statement Tax totals block"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
 ## Cash Flow sheet: Bank balances example
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-bank-balances.png" alt="Cash Flow Statement bank balances section"
+  <img src="/images/cash-statement/cash-flow-bank-balances.png" alt="Cash Flow Statement bank balances section"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
 ## Cash Flow sheet: Balance sheet example
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-balance-sheet.png" alt="Cash Flow Statement balance sheet section (including capital row)"
+  <img src="/images/cash-statement/cash-flow-balance-sheet.png" alt="Cash Flow Statement balance sheet section (including capital row)"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
 ## Reconciliation sheet example
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-reconciliation.png" alt="Reconciliation worksheet showing tolerance, overall status, and per-year PASS/WARN/FAIL"
+  <img src="/images/cash-statement/cash-flow-reconciliation.png" alt="Reconciliation worksheet showing tolerance, overall status, and per-year PASS/WARN/FAIL"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 

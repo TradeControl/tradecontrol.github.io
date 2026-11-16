@@ -20,7 +20,7 @@ The Cash Statement outputs to a **spreadsheet** with a consistent layout in eith
 Both formats are generated from the same financial model. Choose the format on the Cash Statement page; the selection is remembered as the default for that business.
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-header.png" alt="Cash Flow Statement header"
+  <img src="/images/cash-statement/cash-flow-header.png" alt="Cash Flow Statement header"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -87,7 +87,7 @@ The result is a statement that reads like “your model of the business”, not 
 When generating the Cash Statement, you can optionally include features that change what is shown and/or how values are computed.
 
 <div style="max-width: 1200px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-parameters.png" alt="Cash Statement format and content options"
+  <img src="/images/cash-statement/cash-flow-parameters.png" alt="Cash Statement format and content options"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -142,7 +142,7 @@ To enable it, select:
 - **Include Reconciliation** when generating the Cash Statement.
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/cash-flow-reconciliation.png" alt="Cash Flow reconciliation worksheet (annual bridge)"
+  <img src="/images/cash-statement/cash-flow-reconciliation.png" alt="Cash Flow reconciliation worksheet (annual bridge)"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 

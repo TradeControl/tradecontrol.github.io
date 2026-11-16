@@ -38,7 +38,7 @@ Select a node in the tree to see the details pane update immediately.
 
 <div style="max-width: 900px; margin: 1rem 0;">
   <img
-    src="/images/tax-configurator-desktop.png"
+    src="/images/tax-hub/tax-configurator-desktop.png"
     alt="Tax Configurator desktop view showing the tree on the left and details pane on the right"
     style="width: 100%; height: auto; display: block; border-radius: 8px;"
   />
@@ -56,7 +56,7 @@ A bottom action bar gives you the key actions for the selected node:
 
 <div style="max-width: 400px; margin: 1rem 0;">
   <img
-    src="/images/tax-configurator-mobile.png"
+    src="/images/tax-hub/tax-configurator-mobile.png"
     alt="Tax Configurator mobile view showing the action bar and selected node details"
     style="width: 100%; height: auto; display: block; border-radius: 8px;"
   />
@@ -102,7 +102,7 @@ The validation list is designed to stay readable on smaller screens. On mobile, 
 
 <div style="max-width: 900px; margin: 1rem 0;">
   <img
-    src="/images/tax-configurator-validation.png"
+    src="/images/tax-hub/tax-configurator-validation.png"
     alt="Tax Configurator desktop view showing validation"
     style="width: 100%; height: auto; display: block; border-radius: 8px;"
   />

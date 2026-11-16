@@ -35,7 +35,7 @@ The Category Tree provides an interactive view over Cash Categories, Cash Codes,
   - Screenshot placeholder:
   
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-desktop.png" alt="Category Tree desktop mode"
+  <img src="/images/category-tree/category-tree-desktop.png" alt="Category Tree desktop mode"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -45,7 +45,7 @@ The Category Tree provides an interactive view over Cash Categories, Cash Codes,
   - Screenshot placeholder:
 
 <div style="max-width: 600px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-mobile.png" alt="Category Tree mobile mode"
+  <img src="/images/category-tree/category-tree-mobile.png" alt="Category Tree mobile mode"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -88,7 +88,7 @@ Key enums and special keys used throughout the UI and server handlers:
 Screenshot placeholders for annotated node types:
 
 <div style="max-width: 600px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-anatomy.png" alt="Category Tree anatomy"
+  <img src="/images/category-tree/category-tree-anatomy.png" alt="Category Tree anatomy"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -148,7 +148,7 @@ Create and edit operations use Razor Pages. On desktop they load embedded into t
   - Screenshot:
 
  <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-add-cash-code.png" alt="Add a new Cash Code"
+  <img src="/images/category-tree/category-tree-add-cash-code.png" alt="Add a new Cash Code"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -159,7 +159,7 @@ Create and edit operations use Razor Pages. On desktop they load embedded into t
   - Screenshot:
 
  <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-add-category-code.png" alt="Add a new Category Code"
+  <img src="/images/category-tree/category-tree-add-category-code.png" alt="Add a new Category Code"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -173,7 +173,7 @@ Create and edit operations use Razor Pages. On desktop they load embedded into t
   - Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-expressions.png" alt="Cash expressions"
+  <img src="/images/category-tree/category-tree-expressions.png" alt="Cash expressions"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -185,7 +185,7 @@ Create and edit operations use Razor Pages. On desktop they load embedded into t
   - Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-primary-total.png" alt="Set Primary Totals"
+  <img src="/images/category-tree/category-tree-primary-total.png" alt="Set Primary Totals"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -217,7 +217,7 @@ Reordering is contextual. All reorders are admin-only and persist server-side th
   - Screenshot:
 
 <div style="max-width: 600px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-reorder.png" alt="Order statements"
+  <img src="/images/category-tree/category-tree-reorder.png" alt="Order statements"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -240,7 +240,7 @@ Enable/Disable toggles availability without deleting items.
   - Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-disable.png" alt="Enable/disable hierarchies"
+  <img src="/images/category-tree/category-tree-disable.png" alt="Enable/disable hierarchies"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -265,7 +265,7 @@ Expressions compute derived values and are maintained in a flat list under `__EX
 - Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-expression-detail.png" alt="Cash Expression Details"
+  <img src="/images/category-tree/category-tree-expression-detail.png" alt="Cash Expression Details"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -290,7 +290,7 @@ Mobile uses a single-pane tree with an adaptive action bar; edit and view action
 - Screenshot:
 
 <div style="max-width: 600px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-mobile-action-bar.png" alt="Mobile action bar"
+  <img src="/images/category-tree/category-tree-mobile-action-bar.png" alt="Mobile action bar"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -335,7 +335,7 @@ The Disconnected subtree lists categories that are not currently mapped into the
 - Screenshot:
 
 <div style="max-width: 800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-disconnected.png" alt="Disconnected categories"
+  <img src="/images/category-tree/category-tree-disconnected.png" alt="Disconnected categories"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -361,7 +361,7 @@ The primary hierarchy models Profit and VAT structures and anchors user navigati
 - Screenshot:
 
 <div style="max-width: 1800px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-primary-root.png" alt="Primary Roots"
+  <img src="/images/category-tree/category-tree-primary-root.png" alt="Primary Roots"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
@@ -408,7 +408,7 @@ Visual cues make the tree scannable and consistent.
 - Screenshot:
 
 <div style="max-width: 400px; margin: 1rem 0; text-align: left; padding-left: 1rem;">
-  <img src="/images/category-tree-node-types.png" alt="Category Tree node type key"
+  <img src="/images/category-tree/category-tree-node-types.png" alt="Category Tree node type key"
        style="width: 100%; height: auto; display: inline-block; border-radius: 8px;" />
 </div>
 
