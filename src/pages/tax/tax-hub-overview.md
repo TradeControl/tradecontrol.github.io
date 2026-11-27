@@ -14,7 +14,7 @@ Tax Hub supports:
 - Corporation Tax computation, computation iXBRL and CT600 package preparation; and
 - Companies House accounts preparation for the approved unaudited filleted FRS 105 micro-entity scope.
 
-VAT and sole-trader reporting are supported capabilities. Companies House filing supports unaudited filleted FRS 105 micro-entity accounts. Corporation Tax remains separately gated.
+VAT and sole-trader reporting are supported capabilities. Companies House filing supports unaudited filleted FRS 105 micro-entity accounts. Corporation Tax software recognition is **Application Pending**; production filing remains unavailable until recognition and production activation are complete.
 
 <div style="max-width: 1400px; margin: 1rem 0;">
     <a href="/tax/tax-hub-overview#guide" title="Tax Hub — click to explore">
@@ -52,7 +52,9 @@ Both business types can use VAT when VAT registration is enabled.
 
 Tax Hub provides guided VAT and Companies House filing journeys. Companies House filing includes year-end evidence review, exact-document preparation, attributable approval, controlled submission, acknowledgement and status continuation. Remember that a gateway acknowledgement confirms receipt but is not the same as acceptance.
 
-Corporation Tax remains separately gated by its computation-taxonomy dependency.
+The Corporation Tax journey is implemented through calculation review, exact-document preparation,
+approval, controlled submission and durable outcome retrieval. Its status is **Application Pending**;
+the production submission gate remains closed.
 
 ## Guide
 

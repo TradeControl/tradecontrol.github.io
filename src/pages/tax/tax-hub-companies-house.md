@@ -43,7 +43,6 @@ Starting the journey does not send anything to Companies House.
     style="width: 100%; height: auto; display: block; border-radius: 8px;"
   />
 </div>
-
 ## Review the accounting evidence
 
 The guided review confirms the year-end evidence behind the accounts:
@@ -166,8 +165,10 @@ The result may be:
   />
 </div>
 
-<div style="max-width: 1400px; margin: 1rem 0; padding: 1rem; border: 2px dashed #aaa; border-radius: 8px;">
-  <strong>Screenshot required:</strong> An accepted filing after the status enquiry.<br />
-  Save as <code>/public/images/tax-hub/companies-house-status-accepted.png</code>.<br />
-  Show the Companies House-derived <strong>Accepted</strong> state, submission reference and latest status enquiry.
+<div style="max-width: 1200px; margin: 1rem 0;">
+  <img
+    src="/images/tax-hub/companies-house-status-accepted.png"
+    alt="An accepted filing after the status enquiry."
+    style="width: 100%; height: auto; display: block; border-radius: 8px;"
+  />
 </div>
