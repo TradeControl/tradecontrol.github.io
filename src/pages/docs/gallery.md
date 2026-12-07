@@ -815,7 +815,7 @@ permalink: /docs/gallery
   #tc-main .tc-gallery__single {
     display: grid;
     grid-template-columns: minmax(320px, 1.08fr) minmax(300px, .92fr);
-    align-items: stretch;
+    align-items: start;
     margin-bottom: clamp(2rem, 5vw, 4.5rem);
     border: 1px solid rgba(255, 255, 255, .1);
     background: linear-gradient(155deg, rgba(16, 21, 27, .98), rgba(8, 11, 14, .99));

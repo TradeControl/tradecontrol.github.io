@@ -6,7 +6,7 @@ permalink: dev/index
 
 Trade Control is replacing its functional Accounts and MIS prototypes with a production web platform. The prototypes remain in active private use and provide the accounting and operational model for the new implementation, but they are not commercially delivered products.
 
-Last reviewed 10 November 2026.
+Last reviewed 7 December 2026.
 
 ## The prototype foundation
 
@@ -16,7 +16,7 @@ Their source is retained in the archived [Office prototype](https://github.com/T
 
 ## Release 1 — Accounts Mode
 
-[TradeControl Web](https://github.com/TradeControl/tradecontrol.web) is the production replacement for Accounts Mode. It carries the established accounting model into an ASP.NET Core web application with clearer workflows, stronger evidence boundaries and deployment suitable for a supported service.
+[TradeControl Web](https://github.com/TradeControl/tradecontrol.web) is the production successor to the working prototypes. It carries their established accounting model into an ASP.NET Core web application with clearer workflows, stronger evidence boundaries and deployment suitable for a supported service. Accounts Mode deliberately exposes the accounting part of the underlying triadic model, enabling a focused first release while preserving the Project and Object foundations required by MIS Mode.
 
 ### Implemented product capabilities
 
@@ -26,25 +26,26 @@ Their source is retained in the archived [Office prototype](https://github.com/T
 - The Tax Hub workspace and its accounting-source review facilities.
 - The VAT preparation, approval and submission journey, technically validated against HMRC's sandbox services.
 - The [Companies House accounts journey](/tax/tax-hub-companies-house) for unaudited, filleted FRS 105 micro-entity accounts, including accounting-evidence review, exact-document preparation, approval, controlled submission and status continuation.
+- The [Company Corporation Tax journey](/tax/tax-hub-business-tax-company/) for the supported ordinary FRS 105 micro-entity profile, including transaction-derived calculation, exact accounts and computation documents, declaration, immutable approval, controlled submission, recovery and durable outcome evidence.
 - [Category Tree change control](/cash/categories/change-control), preserving the classifications used by statutory submissions while allowing the live tree to evolve through reviewed successor versions.
 
 ### Work continuing toward first release
 
-- Corporation Tax integration and its relationship with the statutory accounts.
-- Production access and operational completion for the supported tax-authority services.
-- A secure multi-tenant deployment with an absolute boundary between business instances.
+- HMRC recognition and production-access decisions for the supported VAT and Corporation Tax services.
+- Production activation and operational completion for the supported authority services.
+- Commissioning the customer service from the reviewed production-shaped multi-tenant foundation.
 - Installation, administration, monitoring, recovery and alternative-deployment guidance.
 - Final product documentation and release acceptance.
 
 Self Assessment remains under consideration for the first release. Its inclusion will be decided against the remaining launch workload rather than presented here as either committed or excluded.
 
-Companies House has approved the software for the accounts type developed to date and supplied the protected live package reference. The complete journey is being documented and exercised in the official test environment; live activation remains deferred until the multi-tenant production service and its operational controls exist.
+Companies House has approved the software for the accounts type developed to date and supplied the protected live package reference. The complete filing and revised-accounts journeys have been exercised in the official test environment. Controlled production use is now available independently of the pending HMRC recognition work.
 
-The VAT workflow is technically implemented and tested. External production approval, credentials and compatible-software listing remain separate authority dependencies and are not implied by implementation completion.
+The VAT workflow is technically implemented and tested, and its production-recognition request is awaiting HMRC's response. The Corporation Tax workflow has completed local validation, HMRC test-service validation, External Test Service testing and comprehensive product testing; its recognition process is also awaiting HMRC's response. Neither implementation completion nor an application-pending status claims HMRC recognition, compatible-software listing or production activation.
 
 ## Production delivery
 
-Release 1 is complete only when the implemented Accounts Mode capabilities can be operated as a secure, supportable service. The development deployment is deliberately a single-business environment and is not evidence of production multi-tenant isolation.
+Release 1 is complete only when the implemented Accounts Mode capabilities can be operated as a secure, supportable service. The integration deployment now exercises production-shaped multi-tenant isolation, protected evidence and authority workflows. It remains an assurance environment rather than the customer production service.
 
 The production programme therefore includes:
 
