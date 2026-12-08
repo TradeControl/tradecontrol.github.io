@@ -6,7 +6,7 @@ permalink: /cash/manager/assets
 
 Use the Assets workspace when you are working with asset-account activity in Cash Manager.
 
-This workspace exists because asset accounts are not handled in the same way as ordinary cash or dummy accounts.
+This workspace exists because asset accounts are not handled in the same way as ordinary cash accounts.
 
 ## What the Assets workspace is for
 

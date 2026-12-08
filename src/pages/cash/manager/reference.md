@@ -52,10 +52,6 @@ Supports statement, payments, transfers, and account maintenance.
 
 Supports statement, asset workflows, and account maintenance.
 
-### Dummy
-
-Supports statement, payments, and account maintenance.
-
 ## Common behaviours
 
 ### Statement-first workflow

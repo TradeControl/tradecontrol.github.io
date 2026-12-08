@@ -26,7 +26,6 @@ In practical terms:
 
 - `Cash` accounts support payment and transfer workflows
 - `Asset` accounts support asset-entry workflows
-- `Dummy` accounts support payment workflows without transfer handling
 
 This keeps each account focused on the kind of activity it is intended to model.
 
