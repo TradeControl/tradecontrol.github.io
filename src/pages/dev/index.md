@@ -6,7 +6,7 @@ permalink: dev/index
 
 Trade Control is replacing its functional Accounts and MIS prototypes with a production web platform. The prototypes remain in active private use and provide the accounting and operational model for the new implementation, but they are not commercially delivered products.
 
-Last reviewed 7 December 2026.
+Last reviewed 19 December 2026.
 
 ## The prototype foundation
 
@@ -28,13 +28,15 @@ Their source is retained in the archived [Office prototype](https://github.com/T
 - The [Companies House accounts journey](/tax/tax-hub-companies-house) for unaudited, filleted FRS 105 micro-entity accounts, including accounting-evidence review, exact-document preparation, approval, controlled submission and status continuation.
 - The [Company Corporation Tax journey](/tax/tax-hub-business-tax-company/) for the supported ordinary FRS 105 micro-entity profile, including transaction-derived calculation, exact accounts and computation documents, declaration, immutable approval, controlled submission, recovery and durable outcome evidence.
 - [Category Tree change control](/cash/categories/change-control), preserving the classifications used by statutory submissions while allowing the live tree to evolve through reviewed successor versions.
+- Managed-sandbox administration for verified database capacity changes from Basic to S2, internal shadow-cost evidence, recovery confidence and durable support requests.
 
 ### Work continuing toward first release
 
 - HMRC recognition and production-access decisions for the supported VAT and Corporation Tax services.
 - Production activation and operational completion for the supported authority services.
 - Commissioning the customer service from the reviewed production-shaped multi-tenant foundation.
-- Installation, administration, monitoring, recovery and alternative-deployment guidance.
+- Subscription, tenant-lifecycle, operator-service and commercial-accounting interfaces for managed hosting.
+- Production commissioning, administration, monitoring, recovery and support procedures.
 - Final product documentation and release acceptance.
 
 Self Assessment remains under consideration for the first release. Its inclusion will be decided against the remaining launch workload rather than presented here as either committed or excluded.
@@ -50,10 +52,13 @@ Release 1 is complete only when the implemented Accounts Mode capabilities can b
 The production programme therefore includes:
 
 - tenant-specific identity, data, evidence, credential and storage boundaries;
+- subscription, tenant-lifecycle and operator-service controls;
 - controlled authority configuration and live activation;
 - backup, recovery, audit and operational support;
 - deployment and upgrade procedures; and
-- a documented route for independently hosted installations.
+- a clear boundary for independent operation of the free software.
+
+The [deployment documentation](/deployment/hosting-overview) distinguishes the proved sandbox topology from the managed service and commercial controls still to be implemented. It also explains the current boundary for organisations that choose to build and operate the source independently.
 
 ## Release 2 — MIS Mode
 

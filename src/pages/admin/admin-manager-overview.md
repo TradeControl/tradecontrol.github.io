@@ -38,52 +38,40 @@ On mobile devices, modules open as full-screen views with a **Back** action to r
 
 ## Modules
 
-- [Setup](/admin/admin-manager-setup)
-  - Configure the baseline business node setup.
-  - Re-initialise the business node with new settings when required.
-- [Synthetic Datasets](/admin/admin-manager-dataset)
-  - Replace the current business data with a synthetic demonstration dataset.
-  - Choose a template, VAT setting, and scenario.
-  - Monitor background installation status until complete.
-- [File Transfer](/admin/admin-manager-file-transfer)
-  - Browse registered files by content type.
-  - Sync the database with the server file system.
-  - Upload, download, inspect, and delete files.
-- [HTML Templates](/admin/admin-manager-html-templates)
-  - Manage invoice templates and system templates.
-  - Assign documents, images, and related resources.
-  - Parse templates to validate output rendering.
-- [Mail Host](/admin/admin-manager-mail-host)
-  - Confirm the system-managed email route and optionally manage a tenant SMTP override.
-  - Send a test email and review the result in Event Viewer.
-  - Rotate encryption keys used for stored tenant-host passwords.
-- [Users - Registration process](/admin/admin-manager-user-registration)
-  - Understand registration states and the end-to-end workflow.
-  - Troubleshoot missing emails and pending approval.
-- [Users](/admin/admin-manager-users)
-  - Process confirmed registrations by creating `Usr.tbUser`.
-  - Assign roles and delete users safely.
-- [Customer Exit](/admin/admin-manager-customer-exit)
-  - Review what is included in a provider-switching archive and what is excluded.
-  - Acknowledge the security warning before generating a download.
-  - Export documented JSON business data and tenant-owned files.
-  - Confirm the attributable generation event in Event Viewer.
-- [Financial Periods](/admin/admin-manager-periods)
-  - Set the financial year and monthly boundaries.
-  - Close months and rebuild closed periods after historic changes.
-- [Tax Configuration](/admin/admin-manager-tax-config)
-  - Tax Settings: due rules and scheduling per tax type.
-  - Tax Codes: VAT codes and rounding rules used in transactions.
-  - Tax Rates & Adjustments: corporation tax rates over time and windowed adjustments.
-- [Reporting Profiles](/admin/admin-manager-reporting-profiles)
-  - Maintain authority registrations and durable statutory filing settings.
-  - Review readiness before preparing submissions in Tax Hub.
-- [Classifications](/admin/admin-manager-classifications)
-  - Invoice Settings: set the next document numbers per invoice type.
-  - Subject Types: classify organizations using cash polarity.
-- [Event Viewer](/admin/admin-manager-event-viewer)
-  - Review errors, warnings, and information events.
-  - Inspect full event messages and submit selected errors to support.
+The navigation tree groups related modules by administrative responsibility. Some modules appear only when the business or hosting environment supports them.
+
+### Company
+
+- **[Setup](/admin/admin-manager-setup)** — configure the business node and, for demonstration businesses, open [Synthetic Demo Data](/admin/admin-manager-dataset).
+- **[File Transfer](/admin/admin-manager-file-transfer)** — browse, synchronise, upload, download and maintain tenant-owned files.
+- **[Users](/admin/admin-manager-users)** — create internal user profiles and assign roles after registration; see the [registration process](/admin/admin-manager-user-registration) when investigating a pending user.
+- **[Customer Exit](/admin/admin-manager-customer-exit)** — generate a documented archive of portable business data and tenant-owned files.
+
+### Documents
+
+- **[HTML Templates](/admin/admin-manager-html-templates)** — maintain invoice and system templates together with their documents, images and other resources.
+- **[Email Host](/admin/admin-manager-mail-host)** — review the system email route, manage an optional tenant SMTP override and send a test message.
+
+### Infrastructure
+
+- **[Capacity & Azure](/admin/admin-manager-capacity-azure)** — review database health, size and internal shadow-cost evidence, and request supported Basic, S0, S1 or S2 capacity changes.
+- **[Backup & Recovery](/admin/admin-manager-backup-recovery)** — review protection and recovery-exercise evidence, and submit an operator-controlled recovery assistance request.
+
+These managed-hosting modules are hidden when the active deployment does not provide the corresponding capability.
+
+### Tax
+
+- **[Financial Periods](/admin/admin-manager-periods)** — maintain financial years and monthly boundaries, close periods and rebuild historic results when required.
+- **[Tax Settings, Codes, Rates & Adjustments](/admin/admin-manager-tax-config)** — configure tax scheduling, transaction tax codes, rates and dated adjustments.
+- **[Reporting Profiles](/admin/admin-manager-reporting-profiles)** — maintain authority registrations and review statutory filing readiness.
+
+### Classifications
+
+- **[Invoice Settings and Subject Types](/admin/admin-manager-classifications)** — maintain document numbering and classify organisations using cash polarity.
+
+### Diagnostics
+
+- **[Event Viewer](/admin/admin-manager-event-viewer)** — inspect errors, warnings and information events, and submit selected errors to support.
 
 ## Related deployment documentation
 

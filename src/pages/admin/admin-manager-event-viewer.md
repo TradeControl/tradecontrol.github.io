@@ -6,7 +6,7 @@ permalink: /admin/admin-manager-event-viewer
 
 Event Viewer is the diagnostics module inside Admin Manager.
 
-Use it to review application events, inspect full error messages, submit support requests for selected errors, and archive older entries where you have permission.
+Use it to review application events, inspect full error messages, submit support requests for selected errors, and delete older entries where you have permission.
 
 <div style="max-width: 1200px; margin: 1rem 0;">
     <img
@@ -71,25 +71,27 @@ When you select an event, the detail pane shows:
 
 ## Submit a support request
 
-If the selected entry is an **Error**, and support email delivery is configured, Event Viewer can submit that error as a support request.
+If the selected entry is an **Error**, an administrator or manager can submit it through the shared support request workflow.
 
 You can optionally add extra notes before submitting.
 
-For support submission to work, the following must already be configured:
+When you select **Submit**, Trade Control:
 
-- an active Mail Host
-- a Support Request system template
+- disables the action and reports that the request is being recorded
+- creates a durable support record before attempting notification
+- includes the selected event and your optional note
+- reports the support reference when the request has been recorded
+- identifies when notification is still pending instead of losing the request
 
-See:
+Notification delivery uses the support recipient configured for the hosted service. A temporary email failure does not remove the recorded request.
 
-- [Admin Manager – Mail Host](/admin/admin-manager-mail-host)
-- [Admin Manager – HTML Templates](/admin/admin-manager-html-templates)
+The same durable workflow is used by [Backup & Recovery](/admin/admin-manager-backup-recovery) when an administrator requests recovery assistance.
 
-## Archive older entries
+## Delete older entries
 
-Administrators can archive older event log entries from the selected point in time.
+Administrators can permanently delete the selected event and all older event log entries.
 
-Use **Archive older entries** when you want to keep the current log focused on recent activity while preserving a controlled archive boundary.
+Use **Delete selected and older entries** only after confirming that the entries are no longer needed for diagnosis or support. This action does not create an archive copy.
 
 ## Common uses
 

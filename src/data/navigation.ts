@@ -21,7 +21,7 @@ export const navigationSections: NavigationSection[] = [
     items: [
       { label: "Administration", href: "/admin/admin-manager-overview" },
       { label: "Tax Configurator", href: "/tax/tax-configurator" },
-      { label: "Deployment", href: "/deployment/web-deployment-overview" },
+      { label: "Deployment", href: "/deployment/hosting-overview" },
     ],
   },
   {
