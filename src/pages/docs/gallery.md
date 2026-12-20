@@ -205,7 +205,7 @@ permalink: /docs/gallery
   </section>
   <section class="tc-gallery__still-works" aria-labelledby="still-works-title">
     <header class="tc-gallery__section-header">
-      <p class="tc-gallery__eyebrow">Works 02–04</p>
+      <p class="tc-gallery__eyebrow">Works 02–05</p>
       <h2 id="still-works-title">Works currently in stillness</h2>
       <p>
         Each has reached its still composition and word-picture. They are complete
@@ -361,16 +361,70 @@ permalink: /docs/gallery
         </nav>
       </div>
     </article>
+    <article class="tc-gallery__single" id="industrial-revolution" aria-labelledby="industrial-revolution-title">
+      <figure class="tc-gallery__media">
+        <a href="/images/gallery/industrial-revolution.png" target="_blank" rel="noopener">
+          <img src="/images/gallery/industrial-revolution.png" alt="A monochrome microscopic weld rendered as flowing graphite currents, crystalline folds, viaducts and a distant city on fibrous paper" loading="lazy" decoding="async">
+        </a>
+        <figcaption>Still composition</figcaption>
+      </figure>
+      <div class="tc-gallery__single-body">
+        <p class="tc-gallery__medium">Work 05 · Still composition</p>
+        <h3 id="industrial-revolution-title">Industrial Revolution</h3>
+        <p class="tc-gallery__subtitle">The Memory of Fire</p>
+        <p class="tc-gallery__lead">Solidity that has not stopped flowing.</p>
+        <details class="tc-gallery__word-picture">
+          <summary>Read the word-picture</summary>
+          <div class="tc-gallery__essay">
+            <p>
+              A vast darkness occupies the paper, neither landscape nor void, but the interior of something whose
+              boundaries lie beyond sight. Its surface is dense with graphite, pressed into the ancient fibres of Japanese
+              washi until paper and carbon appear inseparable. Across this darkness run pale, restless currents, not drawn
+              upon the surface but excavated from it, as though some immense and invisible force has exposed the movements
+              imprisoned within the material.
+            </p>
+            <p>
+              Immense structures are already in motion, though nothing moves. Their boundaries fold inward, disappear
+              beneath one another, and emerge elsewhere as unfamiliar forms. Broad currents gather into narrow passages,
+              divide into delicate tributaries, then return upon themselves in sweeping arcs. What appears to advance may
+              equally be retreating; what seems to dissolve may be gathering substance. There is no centre from which the
+              movement originates, no direction in which it finally resolves. Deep within the interwoven forms, opposing
+              forces have surrendered their separate identities, yet the tension of their encounter remains. The entire
+              structure seems suspended between an event that has already happened and one that has not yet finished.
+            </p>
+            <p>
+              There is no flame. Heat has already passed through this place, yet its action remains everywhere. In the
+              compressed darkness, in the sudden brilliance of exposed paper, in forms that appear to move while possessing
+              the permanence of stone. The metal has cooled, but the movement has not departed. It has become the structure
+              itself.
+            </p>
+            <p>
+              Beyond the turbulence, the pale currents stretch into an intricate lattice of impossible scale. Their
+              branching passages acquire a strange architectural precision, as though the metal itself has learned to
+              build. Vast arches rise from the darkness, their foundations lost among the crystalline folds. Slender
+              structures gather along the luminous channels, while distant geometries emerge and dissolve in the grain of
+              the paper. Nothing quite declares itself a city, yet everywhere there is the unmistakable presence of human
+              endeavour. The currents pass through these structures without beginning or end, carrying their forms into the
+              surrounding darkness, where they become indistinguishable once more from the flowing metal. It is impossible
+              to tell whether this immense world is rising from the weld or being drawn back into it.
+            </p>
+            <p>
+              The eye returns to the centre, seeking the boundary where the two original bodies met. It cannot be found. In
+              its place lies an intricate region of becoming, where separation has generated unity without extinguishing
+              the history of either. The smallest structures seem to contain the movements of the largest, while the immense
+              machinery of civilisation depends upon transformations almost too small to see.
+            </p>
+            <p>
+              There is no figure, no factory, no locomotive, no triumphant monument to progress. Only graphite, paper, and
+              the pale traces of an extraordinary event. The image possesses the stillness of an ancient fossil and the
+              restless energy of something not yet complete.
+            </p>
+            <p><strong>Solidity that has not stopped flowing.</strong></p>
+          </div>
+        </details>
+      </div>
+    </article>
   </section>
-  <footer class="tc-gallery__continuation">
-    <p class="tc-gallery__eyebrow">Prelude</p>
-    <p>
-      These first four works form a prelude. The gallery's central visual territory
-      lies in the triadic <strong>Object–Subject–Project</strong> schema established by
-      <a href="https://github.com/iamonnox/papers/blob/main/SPO/production-theory.md" target="_blank" rel="noopener noreferrer">Production Theory</a>,
-      and in the functions and concepts through which that structure becomes a working system.
-    </p>
-  </footer>
 </div>
 
 <style>
@@ -828,26 +882,6 @@ permalink: /docs/gallery
 
   #tc-main .tc-gallery__single:nth-of-type(even) .tc-gallery__media {
     order: 2;
-  }
-
-  #tc-main .tc-gallery__continuation {
-    margin-top: clamp(4rem, 8vw, 8rem);
-    padding: clamp(2rem, 5vw, 4.5rem);
-    border-top: 1px solid var(--gallery-line);
-    border-bottom: 1px solid var(--gallery-line);
-    text-align: center;
-  }
-
-  #tc-main .tc-gallery__continuation p {
-    max-width: 48ch;
-    margin-inline: auto !important;
-    color: var(--gallery-text) !important;
-    font-size: clamp(1.02rem, 1.25vw, 1.2rem);
-  }
-
-  #tc-main .tc-gallery__continuation .tc-gallery__eyebrow {
-    color: var(--gallery-gold) !important;
-    font-size: .72rem;
   }
 
   @media (max-width: 1080px) {
