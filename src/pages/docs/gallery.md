@@ -311,49 +311,66 @@ permalink: /docs/gallery
     </article>
     <article class="tc-gallery__single" id="system-administration" aria-labelledby="system-administration-title">
       <figure class="tc-gallery__media">
-        <a href="/images/gallery/admin-gateway.png" target="_blank" rel="noopener">
-          <img src="/images/gallery/admin-gateway.png" alt="A monumental dark crescent gateway opening in a star field around a white-gold horizon" loading="lazy" decoding="async">
+        <a href="/images/gallery/the-loom.png" target="_blank" rel="noopener">
+          <img src="/images/gallery/the-loom.png" alt="An immense blue-and-gold loom weaving luminous threads through a vast field of branching suspended fibres" loading="lazy" decoding="async">
         </a>
         <figcaption>Still composition</figcaption>
       </figure>
       <div class="tc-gallery__single-body">
         <p class="tc-gallery__medium">Work 04 · Still composition</p>
         <h3 id="system-administration-title">System Administration</h3>
-        <p class="tc-gallery__subtitle">Administration Gate</p>
-        <p class="tc-gallery__lead">A colossal crescent hangs in the star-scattered dark, its arc so vast it could be mistaken for a megastructure.</p>
+        <p class="tc-gallery__subtitle">The Loom</p>
+        <p class="tc-gallery__lead">Tension fills an immeasurable interior, holding immense structures in an arrangement that seems both inevitable and precarious.</p>
         <details class="tc-gallery__word-picture">
           <summary>Read the word-picture</summary>
           <div class="tc-gallery__essay">
             <p>
-              A colossal crescent hangs in the star-scattered dark, its arc so vast it could be mistaken for the rim of a
-              half-moon or the exposed hull of a megastructure. Its surface is a mosaic of crystalline facets, each one
-              etched with glowing runes arranged in recursive, algorithmic patterns. They pulse with a slow, deliberate
-              rhythm, as if the entire structure is thinking in cycles too long for humans to perceive.
+              Tension fills an immeasurable interior, holding immense structures in an arrangement that seems both
+              inevitable and precarious.
             </p>
             <p>
-              Along the inner curve of the crescent runs a horizontal incision of white-gold light—thin at the edges,
-              brightest at the centre. The frame remains perfectly still, but the aperture is alive. Light spills upward
-              from the slit in layered waves, each one a faint echo of a previous state, frozen mid-unfolding. The effect is
-              of a dimensional horizon slowly opening, as though the universe is peeling back a membrane to reveal the
-              structured world beneath.
+              Through the mineral-blue darkness rise two great forms, neither columns nor walls, their substance composed
+              of innumerable luminous strands drawn together until they possess the density of solid matter. Between them
+              hangs a vast field of filaments, pale gold, silver and translucent blue, each held in exquisite tension. Their
+              intersections shimmer with a light that seems to originate within the material itself.
             </p>
             <p>
-              Beyond the aperture lies a deep, recursive interior: stacked planes of geometry, drifting modules, branching
-              filaments of light. Some layers resemble crystalline cities; others resemble circuit-trees; others are pure
-              matrices of shifting glyphs. They recede into infinity, each one semi-transparent, each one a different
-              configuration of the system's inner logic. It feels like looking into the mind of the ERP itself.
+              Gradually, the structure reveals its purpose. This is a loom, though its boundaries are uncertain. Its immense
+              uprights dissolve into the surrounding architecture, while the architecture gathers itself into the
+              instrument. There is no visible foundation. The loom appears suspended within the very fabric from which it
+              has been made.
             </p>
             <p>
-              The crescent does not move. The aperture does not animate. Yet the entire structure feels caught in a single
-              frame of an ongoing computation—an AI thought made visible, a gateway opening across a cosmic horizon.
+              At its centre, a narrow disturbance passes through the ordered filaments. Some rise, others descend, opening a
+              fleeting interval through which a brilliant thread crosses. Where it passes, the separate strands acquire
+              relationships they did not previously possess. Light gathers at their intersections, spreading through the
+              structure in delicate branching patterns. What was a field of possibilities becomes an intricate
+              configuration, its smallest elements repeating and transforming within increasingly complex forms.
+            </p>
+            <p>But the emerging fabric does not simply advance away from its maker.</p>
+            <p>
+              It folds through impossible depths, rising into translucent planes and vast suspended geometries. Some gather
+              into structures reminiscent of the Citadel itself; others remain incomplete, their luminous edges dissolving
+              into the surrounding blue. The fabric passes behind the loom, through its uprights, beneath its working edge,
+              until the distinction between instrument and creation becomes impossible to sustain.
             </p>
             <p>
-              This is the Administration Gate:<br>
-              a horizontal incision in reality,<br>
-              a crescent of carved logic,<br>
-              a threshold into the system's inner dimension,<br>
-              bearing the unmistakable signature of the intelligence that authored it.
+              Within the great supporting structures, finer strands emerge from the darkness. Their crossings gather into
+              intricate assemblies, each bearing the traces of earlier transformations. The immense uprights, seemingly
+              immutable, reveal themselves as constructions of the same order as the fabric passing between them. Their
+              substance has been shaped, joined and brought into being through processes whose origins lie beyond the frame.
             </p>
+            <p>
+              At the working edge, a narrow passage opens among the tensioned filaments. A pale thread crosses, settles into
+              the weave, and changes the arrangement of those around it. The movement is precise, deliberate, almost
+              imperceptible against the scale of the instrument.
+            </p>
+            <p>
+              Beyond the loom, the newly formed fabric extends into the surrounding architecture. Within its intricate folds,
+              structures begin to gather whose purposes are not yet visible. Some will become instruments in their own right,
+              their forms awaiting the processes that will bring them into use.
+            </p>
+            <p>The pale thread disappears into the fabric. Its crossing remains.</p>
           </div>
         </details>
         <nav class="tc-gallery__actions" aria-label="System Administration links">
