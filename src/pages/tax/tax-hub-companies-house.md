@@ -26,6 +26,17 @@ Check the current [Companies House guidance on micro-entity accounts](https://ww
 
 Finish the financial year and review its Annual P&L, year-end Balance Sheet and Equity Bridge in [Tax Hub Accounts](/tax/tax-hub-accounts). Resolve any reconciliation failure and check the underlying debtor, creditor, bank, cash and fixed-asset positions.
 
+### Companies House credentials
+
+There are two different credentials in a software filing:
+
+- The **presenter ID and presenter code** identify the software-filing presenter. On the hosted Trade Control service these are protected service credentials, so ordinary company users do **not** apply for a presenter account or enter these values.
+- The **company authentication code** authorises filing for one company. Your company must have a valid code available through Trade Control's secure onboarding process. It is separate from the presenter credentials, the company number, a GOV.UK One Login and any director identity-verification details.
+
+If the company authentication code is missing, follow the [Companies House guidance on company authentication codes](https://www.gov.uk/guidance/company-authentication-codes-for-online-filing) before beginning the filing journey. Do not send the code by ordinary email or enter it into a reporting-profile reference field.
+
+> **Deployment operators:** A new hosted or self-managed filing deployment needs its own production presenter account. Apply using [Apply to file with Companies House using software](https://www.gov.uk/guidance/apply-to-file-with-companies-house-using-software). Companies House sends the presenter ID and code to the account email after the application is submitted; delivery can take up to an hour. Keep both values secret and install them only through the deployment's protected configuration. This is a one-time deployment setup, not a task for every tenant or filing user.
+
 In **Accounts**, select the completed financial year and open **File Your Accounts**.
 
 ## Start the filing journey
